@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -61,8 +61,8 @@
    "key": "audubon, pa",
    "city": "Audubon",
    "state": "PA",
-   "checkin": "2026-11-28",
-   "checkout": "2026-11-29",
+   "checkin": "2026-11-29",
+   "checkout": "2026-11-30",
    "shoot": "Lower Providence Ice Breaker 600"
   },
   {
@@ -438,7 +438,7 @@
    "city": "Frisco",
    "state": "TX",
    "checkin": "2026-12-10",
-   "checkout": "2026-12-12",
+   "checkout": "2026-12-13",
    "shoot": "Texans Archery Club-2"
   },
   {
@@ -1165,8 +1165,8 @@
    "key": "thomaston, ct",
    "city": "Thomaston",
    "state": "CT",
-   "checkin": "2026-11-28",
-   "checkout": "2026-11-29",
+   "checkin": "2026-11-29",
+   "checkout": "2026-11-30",
    "shoot": "Clock Tower Series #2"
   },
   {
