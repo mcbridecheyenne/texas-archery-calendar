@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -8,6 +8,14 @@
    "checkin": "2027-01-08",
    "checkout": "2027-01-09",
    "shoot": "2027 Cottey Classic Event #2"
+  },
+  {
+   "key": "aberdeen, nc",
+   "city": "Aberdeen",
+   "state": "NC",
+   "checkin": "2027-05-14",
+   "checkout": "2027-05-15",
+   "shoot": "2027 USA Archery North Carolina State Outdoor Championship"
   },
   {
    "key": "albuquerque, nm",
@@ -984,6 +992,14 @@
    "checkin": "2027-04-23",
    "checkout": "2027-04-25",
    "shoot": "IBO Southeastern Trad Championship"
+  },
+  {
+   "key": "perry hall, md",
+   "city": "Perry Hall",
+   "state": "MD",
+   "checkin": "2027-01-07",
+   "checkout": "2027-01-10",
+   "shoot": "2027 USA Archery Maryland State Indoor Championship"
   },
   {
    "key": "phoenix, az",
