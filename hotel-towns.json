@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -48,6 +48,14 @@
    "checkin": "2027-02-04",
    "checkout": "2027-02-07",
    "shoot": "Randall County 4H-Randall County Fire Department-2"
+  },
+  {
+   "key": "anchorage, ak",
+   "city": "Anchorage",
+   "state": "AK",
+   "checkin": "2027-01-07",
+   "checkout": "2027-01-09",
+   "shoot": "2027 USA Archery Alaska State Indoor Championship"
   },
   {
    "key": "andover, mn",
@@ -298,6 +306,14 @@
    "shoot": "USA Archery Colorado 3D Indoor Buckle Series #2"
   },
   {
+   "key": "columbus, ne",
+   "city": "Columbus",
+   "state": "NE",
+   "checkin": "2027-01-23",
+   "checkout": "2027-01-24",
+   "shoot": "2027 Nebraska State Indoor (300)"
+  },
+  {
    "key": "dallas, tx",
    "city": "Dallas",
    "state": "TX",
@@ -312,6 +328,14 @@
    "checkin": "2027-01-08",
    "checkout": "2027-01-10",
    "shoot": "Triple Edge Archery-1"
+  },
+  {
+   "key": "del city, ok",
+   "city": "Del City",
+   "state": "OK",
+   "checkin": "2027-01-14",
+   "checkout": "2027-01-17",
+   "shoot": "Southern Indoor Sectionals & National Series 2027 - Arrowhead Archery"
   },
   {
    "key": "des moines, ia",
@@ -498,6 +522,14 @@
    "shoot": "Southwest Indoor Sectionals & National Series 2027 - Corner Archery"
   },
   {
+   "key": "grand island, ne",
+   "city": "Grand Island",
+   "state": "NE",
+   "checkin": "2027-05-15",
+   "checkout": "2027-05-16",
+   "shoot": "2027 Nebraska State Redding"
+  },
+  {
    "key": "grapevine, tx",
    "city": "Grapevine",
    "state": "TX",
@@ -565,7 +597,7 @@
    "key": "hudson, ma",
    "city": "Hudson",
    "state": "MA",
-   "checkin": "2026-12-02",
+   "checkin": "2026-12-03",
    "checkout": "2026-12-06",
    "shoot": "2026 Riverside Festivus"
   },
@@ -754,6 +786,14 @@
    "shoot": "2027 IFAA World Indoor Archery Championships"
   },
   {
+   "key": "mesa, az",
+   "city": "Mesa",
+   "state": "AZ",
+   "checkin": "2027-01-12",
+   "checkout": "2027-01-14",
+   "shoot": "Southwest Indoor Sectionals & National Series 2027 - Timber Mesa Outdoors (Mesa)"
+  },
+  {
    "key": "monroe, wa",
    "city": "Monroe",
    "state": "WA",
@@ -837,7 +877,7 @@
    "key": "newport news, va",
    "city": "Newport News",
    "state": "VA",
-   "checkin": "2026-12-18",
+   "checkin": "2026-12-17",
    "checkout": "2026-12-19",
    "shoot": "Jolly Jingle Shot Jamboree"
   },
@@ -880,22 +920,6 @@
    "checkin": "2027-01-29",
    "checkout": "2027-01-31",
    "shoot": "2027 USA Archery Oklahoma State & JOAD Indoor Championship"
-  },
-  {
-   "key": "omaha, ne",
-   "city": "Omaha",
-   "state": "NE",
-   "checkin": "2027-01-29",
-   "checkout": "2027-01-31",
-   "shoot": "Midwest Indoor Sectionals & National Series 2027 - Golden Arrow Archery Club"
-  },
-  {
-   "key": "omro, wi",
-   "city": "Omro",
-   "state": "WI",
-   "checkin": "2027-01-29",
-   "checkout": "2027-01-31",
-   "shoot": "Great Lakes Indoor Sectionals & National Series 2027 - Omro Bowhunters Club"
   },
   {
    "key": "orange grove, tx",
@@ -1122,6 +1146,14 @@
    "shoot": "2027 USA Archery Pennsylvania State JOAD Indoor Championship"
   },
   {
+   "key": "show low, az",
+   "city": "Show Low",
+   "state": "AZ",
+   "checkin": "2027-01-15",
+   "checkout": "2027-01-17",
+   "shoot": "Southwest Indoor Sectionals & National Series 2027 - Timber Mesa Outdoors (Show Low)"
+  },
+  {
    "key": "simpsonville, ky",
    "city": "Simpsonville",
    "state": "KY",
@@ -1136,14 +1168,6 @@
    "checkin": "2027-01-29",
    "checkout": "2027-01-31",
    "shoot": "Northwest Indoor Sectionals & National Series 2027 - Kenai Penisula Archers"
-  },
-  {
-   "key": "spring hill, fl",
-   "city": "Spring Hill",
-   "state": "FL",
-   "checkin": "2027-01-29",
-   "checkout": "2027-01-31",
-   "shoot": "Southeast Indoor Sectionals & National Series 2027 - Citrus Archery Club"
   },
   {
    "key": "st. louis, mo",
