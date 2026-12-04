@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -157,7 +157,7 @@
    "key": "burkburnett, tx",
    "city": "Burkburnett",
    "state": "TX",
-   "checkin": "2026-12-03",
+   "checkin": "2026-12-04",
    "checkout": "2026-12-05",
    "shoot": "NASP Boomtown Bullseye Tournament"
   },
@@ -293,7 +293,7 @@
    "key": "college station, tx",
    "city": "College Station",
    "state": "TX",
-   "checkin": "2026-12-03",
+   "checkin": "2026-12-04",
    "checkout": "2026-12-06",
    "shoot": "The Texas Ringer 2026"
   },
@@ -546,6 +546,14 @@
    "shoot": "2027 Indiana State and Open Indoor JOAD Championship"
   },
   {
+   "key": "harrington, de",
+   "city": "Harrington",
+   "state": "DE",
+   "checkin": "2027-01-14",
+   "checkout": "2027-01-17",
+   "shoot": "2027 USA Archery Delaware State Indoor Championship"
+  },
+  {
    "key": "hattiesburg, ms",
    "city": "Hattiesburg",
    "state": "MS",
@@ -589,7 +597,7 @@
    "key": "houston, tx",
    "city": "Houston",
    "state": "TX",
-   "checkin": "2026-12-03",
+   "checkin": "2026-12-04",
    "checkout": "2026-12-05",
    "shoot": "Memorial Lutheran School - Advent Invitational"
   },
@@ -597,7 +605,7 @@
    "key": "hudson, ma",
    "city": "Hudson",
    "state": "MA",
-   "checkin": "2026-12-03",
+   "checkin": "2026-12-04",
    "checkout": "2026-12-06",
    "shoot": "2026 Riverside Festivus"
   },
@@ -805,7 +813,7 @@
    "key": "mooringsport, la",
    "city": "Mooringsport",
    "state": "LA",
-   "checkin": "2026-12-03",
+   "checkin": "2026-12-04",
    "checkout": "2026-12-05",
    "shoot": "North Caddo Shooting Club-2"
   },
@@ -1261,7 +1269,7 @@
    "key": "weatherford, tx",
    "city": "Weatherford",
    "state": "TX",
-   "checkin": "2026-12-03",
+   "checkin": "2026-12-04",
    "checkout": "2026-12-06",
    "shoot": "Fort Grard Guns & Archery-2"
   },
@@ -1293,7 +1301,7 @@
    "key": "westfield, in",
    "city": "Westfield",
    "state": "IN",
-   "checkin": "2026-12-03",
+   "checkin": "2026-12-04",
    "checkout": "2026-12-06",
    "shoot": "Hoosier 690 Pro/Am 2026"
   },
@@ -1325,7 +1333,7 @@
    "key": "yukon, ok",
    "city": "Yukon",
    "state": "OK",
-   "checkin": "2026-12-03",
+   "checkin": "2026-12-04",
    "checkout": "2026-12-06",
    "shoot": "Frozen Okie 2026"
   }
