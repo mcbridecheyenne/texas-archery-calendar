@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -157,8 +157,8 @@
    "key": "burkburnett, tx",
    "city": "Burkburnett",
    "state": "TX",
-   "checkin": "2026-12-04",
-   "checkout": "2026-12-05",
+   "checkin": "2026-12-05",
+   "checkout": "2026-12-06",
    "shoot": "NASP Boomtown Bullseye Tournament"
   },
   {
@@ -277,7 +277,7 @@
    "key": "clarkston, mi",
    "city": "Clarkston",
    "state": "MI",
-   "checkin": "2026-12-04",
+   "checkin": "2026-12-05",
    "checkout": "2026-12-06",
    "shoot": "2026 Northern Region Indoor Championship"
   },
@@ -285,7 +285,7 @@
    "key": "claude, tx",
    "city": "Claude",
    "state": "TX",
-   "checkin": "2026-12-04",
+   "checkin": "2026-12-05",
    "checkout": "2026-12-06",
    "shoot": "Armstrong County 4H-3"
   },
@@ -293,7 +293,7 @@
    "key": "college station, tx",
    "city": "College Station",
    "state": "TX",
-   "checkin": "2026-12-04",
+   "checkin": "2026-12-05",
    "checkout": "2026-12-06",
    "shoot": "The Texas Ringer 2026"
   },
@@ -597,15 +597,15 @@
    "key": "houston, tx",
    "city": "Houston",
    "state": "TX",
-   "checkin": "2026-12-04",
-   "checkout": "2026-12-05",
+   "checkin": "2026-12-05",
+   "checkout": "2026-12-06",
    "shoot": "Memorial Lutheran School - Advent Invitational"
   },
   {
    "key": "hudson, ma",
    "city": "Hudson",
    "state": "MA",
-   "checkin": "2026-12-04",
+   "checkin": "2026-12-05",
    "checkout": "2026-12-06",
    "shoot": "2026 Riverside Festivus"
   },
@@ -685,7 +685,7 @@
    "key": "laredo, tx",
    "city": "Laredo",
    "state": "TX",
-   "checkin": "2026-12-04",
+   "checkin": "2026-12-05",
    "checkout": "2026-12-06",
    "shoot": "Arena Archery-2"
   },
@@ -712,6 +712,14 @@
    "checkin": "2027-02-05",
    "checkout": "2027-02-07",
    "shoot": "Hill Country Bowhunters"
+  },
+  {
+   "key": "london, ky",
+   "city": "London",
+   "state": "KY",
+   "checkin": "2027-06-02",
+   "checkout": "2027-06-05",
+   "shoot": "TRU Ball Pro/Am"
   },
   {
    "key": "long beach, ca",
@@ -813,8 +821,8 @@
    "key": "mooringsport, la",
    "city": "Mooringsport",
    "state": "LA",
-   "checkin": "2026-12-04",
-   "checkout": "2026-12-05",
+   "checkin": "2026-12-05",
+   "checkout": "2026-12-06",
    "shoot": "North Caddo Shooting Club-2"
   },
   {
@@ -965,7 +973,7 @@
    "key": "ozone park, ny",
    "city": "Ozone Park",
    "state": "NY",
-   "checkin": "2026-12-04",
+   "checkin": "2026-12-05",
    "checkout": "2026-12-06",
    "shoot": "Pro Line Winter Open"
   },
@@ -989,8 +997,8 @@
    "key": "paramus, nj",
    "city": "Paramus",
    "state": "NJ",
-   "checkin": "2026-12-04",
-   "checkout": "2026-12-05",
+   "checkin": "2026-12-05",
+   "checkout": "2026-12-06",
    "shoot": "2027 Glacier Games"
   },
   {
@@ -1085,8 +1093,8 @@
    "key": "reno, nv",
    "city": "Reno",
    "state": "NV",
-   "checkin": "2026-12-04",
-   "checkout": "2026-12-05",
+   "checkin": "2026-12-05",
+   "checkout": "2026-12-06",
    "shoot": "High Desert Archery December Pin Shoot"
   },
   {
@@ -1141,7 +1149,7 @@
    "key": "san antonio, tx",
    "city": "San Antonio",
    "state": "TX",
-   "checkin": "2026-12-04",
+   "checkin": "2026-12-05",
    "checkout": "2026-12-06",
    "shoot": "Mission Ridge-2"
   },
@@ -1269,7 +1277,7 @@
    "key": "weatherford, tx",
    "city": "Weatherford",
    "state": "TX",
-   "checkin": "2026-12-04",
+   "checkin": "2026-12-05",
    "checkout": "2026-12-06",
    "shoot": "Fort Grard Guns & Archery-2"
   },
@@ -1301,7 +1309,7 @@
    "key": "westfield, in",
    "city": "Westfield",
    "state": "IN",
-   "checkin": "2026-12-04",
+   "checkin": "2026-12-05",
    "checkout": "2026-12-06",
    "shoot": "Hoosier 690 Pro/Am 2026"
   },
@@ -1333,7 +1341,7 @@
    "key": "yukon, ok",
    "city": "Yukon",
    "state": "OK",
-   "checkin": "2026-12-04",
+   "checkin": "2026-12-05",
    "checkout": "2026-12-06",
    "shoot": "Frozen Okie 2026"
   }
