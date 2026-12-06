@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -21,8 +21,8 @@
    "key": "albuquerque, nm",
    "city": "Albuquerque",
    "state": "NM",
-   "checkin": "2026-12-05",
-   "checkout": "2026-12-06",
+   "checkin": "2026-12-06",
+   "checkout": "2026-12-07",
    "shoot": "2026 Winter Warmup"
   },
   {
@@ -154,14 +154,6 @@
    "shoot": "Southern Indoor Sectionals & National Series 2027 - Texas Archery"
   },
   {
-   "key": "burkburnett, tx",
-   "city": "Burkburnett",
-   "state": "TX",
-   "checkin": "2026-12-05",
-   "checkout": "2026-12-06",
-   "shoot": "NASP Boomtown Bullseye Tournament"
-  },
-  {
    "key": "burleson, tx",
    "city": "Burleson",
    "state": "TX",
@@ -277,32 +269,32 @@
    "key": "clarkston, mi",
    "city": "Clarkston",
    "state": "MI",
-   "checkin": "2026-12-05",
-   "checkout": "2026-12-06",
+   "checkin": "2026-12-06",
+   "checkout": "2026-12-07",
    "shoot": "2026 Northern Region Indoor Championship"
   },
   {
    "key": "claude, tx",
    "city": "Claude",
    "state": "TX",
-   "checkin": "2026-12-05",
-   "checkout": "2026-12-06",
+   "checkin": "2026-12-06",
+   "checkout": "2026-12-07",
    "shoot": "Armstrong County 4H-3"
   },
   {
    "key": "college station, tx",
    "city": "College Station",
    "state": "TX",
-   "checkin": "2026-12-05",
-   "checkout": "2026-12-06",
+   "checkin": "2026-12-06",
+   "checkout": "2026-12-07",
    "shoot": "The Texas Ringer 2026"
   },
   {
    "key": "colorado springs, co",
    "city": "Colorado Springs",
    "state": "CO",
-   "checkin": "2026-12-05",
-   "checkout": "2026-12-06",
+   "checkin": "2026-12-06",
+   "checkout": "2026-12-07",
    "shoot": "USA Archery Colorado 3D Indoor Buckle Series #2"
   },
   {
@@ -352,6 +344,14 @@
    "checkin": "2027-02-18",
    "checkout": "2027-02-20",
    "shoot": "Oklahoma Indoor Series Event # 3"
+  },
+  {
+   "key": "dickson, tn",
+   "city": "Dickson",
+   "state": "TN",
+   "checkin": "2027-06-03",
+   "checkout": "2027-06-06",
+   "shoot": "IBO Volunteer State Trad Arrow Fling"
   },
   {
    "key": "dracut, ma",
@@ -597,16 +597,16 @@
    "key": "houston, tx",
    "city": "Houston",
    "state": "TX",
-   "checkin": "2026-12-05",
-   "checkout": "2026-12-06",
-   "shoot": "Memorial Lutheran School - Advent Invitational"
+   "checkin": "2027-01-29",
+   "checkout": "2027-01-31",
+   "shoot": "Knox Archery-2"
   },
   {
    "key": "hudson, ma",
    "city": "Hudson",
    "state": "MA",
-   "checkin": "2026-12-05",
-   "checkout": "2026-12-06",
+   "checkin": "2026-12-06",
+   "checkout": "2026-12-07",
    "shoot": "2026 Riverside Festivus"
   },
   {
@@ -685,8 +685,8 @@
    "key": "laredo, tx",
    "city": "Laredo",
    "state": "TX",
-   "checkin": "2026-12-05",
-   "checkout": "2026-12-06",
+   "checkin": "2026-12-06",
+   "checkout": "2026-12-07",
    "shoot": "Arena Archery-2"
   },
   {
@@ -818,14 +818,6 @@
    "shoot": "2027 USA Archery JOAD Indoor Nationals - WA"
   },
   {
-   "key": "mooringsport, la",
-   "city": "Mooringsport",
-   "state": "LA",
-   "checkin": "2026-12-05",
-   "checkout": "2026-12-06",
-   "shoot": "North Caddo Shooting Club-2"
-  },
-  {
    "key": "morristown, nj",
    "city": "Morristown",
    "state": "NJ",
@@ -877,8 +869,8 @@
    "key": "newark, de",
    "city": "Newark",
    "state": "DE",
-   "checkin": "2026-12-05",
-   "checkout": "2026-12-06",
+   "checkin": "2026-12-06",
+   "checkout": "2026-12-07",
    "shoot": "NC100 Hollyfest - Classic Prep"
   },
   {
@@ -973,8 +965,8 @@
    "key": "ozone park, ny",
    "city": "Ozone Park",
    "state": "NY",
-   "checkin": "2026-12-05",
-   "checkout": "2026-12-06",
+   "checkin": "2026-12-06",
+   "checkout": "2026-12-07",
    "shoot": "Pro Line Winter Open"
   },
   {
@@ -997,9 +989,9 @@
    "key": "paramus, nj",
    "city": "Paramus",
    "state": "NJ",
-   "checkin": "2026-12-05",
-   "checkout": "2026-12-06",
-   "shoot": "2027 Glacier Games"
+   "checkin": "2027-01-08",
+   "checkout": "2027-01-09",
+   "shoot": "2027 Northeast Indoor Championship"
   },
   {
    "key": "paris, tx",
@@ -1090,14 +1082,6 @@
    "shoot": "Southwest Indoor Sectionals & National Series 2027 - South Bay Archery Lessons"
   },
   {
-   "key": "reno, nv",
-   "city": "Reno",
-   "state": "NV",
-   "checkin": "2026-12-05",
-   "checkout": "2026-12-06",
-   "shoot": "High Desert Archery December Pin Shoot"
-  },
-  {
    "key": "roanoke, tx",
    "city": "Roanoke",
    "state": "TX",
@@ -1149,8 +1133,8 @@
    "key": "san antonio, tx",
    "city": "San Antonio",
    "state": "TX",
-   "checkin": "2026-12-05",
-   "checkout": "2026-12-06",
+   "checkin": "2026-12-06",
+   "checkout": "2026-12-07",
    "shoot": "Mission Ridge-2"
   },
   {
@@ -1277,8 +1261,8 @@
    "key": "weatherford, tx",
    "city": "Weatherford",
    "state": "TX",
-   "checkin": "2026-12-05",
-   "checkout": "2026-12-06",
+   "checkin": "2026-12-06",
+   "checkout": "2026-12-07",
    "shoot": "Fort Grard Guns & Archery-2"
   },
   {
@@ -1309,8 +1293,8 @@
    "key": "westfield, in",
    "city": "Westfield",
    "state": "IN",
-   "checkin": "2026-12-05",
-   "checkout": "2026-12-06",
+   "checkin": "2026-12-06",
+   "checkout": "2026-12-07",
    "shoot": "Hoosier 690 Pro/Am 2026"
   },
   {
@@ -1341,8 +1325,8 @@
    "key": "yukon, ok",
    "city": "Yukon",
    "state": "OK",
-   "checkin": "2026-12-05",
-   "checkout": "2026-12-06",
+   "checkin": "2026-12-06",
+   "checkout": "2026-12-07",
    "shoot": "Frozen Okie 2026"
   }
  ]
