@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -21,9 +21,9 @@
    "key": "albuquerque, nm",
    "city": "Albuquerque",
    "state": "NM",
-   "checkin": "2026-12-06",
-   "checkout": "2026-12-07",
-   "shoot": "2026 Winter Warmup"
+   "checkin": "2027-02-25",
+   "checkout": "2027-02-27",
+   "shoot": "2027 USA Archery JOAD Indoor Nationals - NM"
   },
   {
    "key": "allen, tx",
@@ -266,36 +266,28 @@
    "shoot": "2027 California State Indoor Championships - Chula Vista (U13 and U15)"
   },
   {
-   "key": "clarkston, mi",
-   "city": "Clarkston",
-   "state": "MI",
-   "checkin": "2026-12-06",
-   "checkout": "2026-12-07",
-   "shoot": "2026 Northern Region Indoor Championship"
-  },
-  {
    "key": "claude, tx",
    "city": "Claude",
    "state": "TX",
-   "checkin": "2026-12-06",
-   "checkout": "2026-12-07",
-   "shoot": "Armstrong County 4H-3"
+   "checkin": "2027-01-15",
+   "checkout": "2027-01-17",
+   "shoot": "Southern Indoor Sectionals & National Series 2027 - Armstrong County 4H Shooting Sports"
   },
   {
    "key": "college station, tx",
    "city": "College Station",
    "state": "TX",
-   "checkin": "2026-12-06",
-   "checkout": "2026-12-07",
-   "shoot": "The Texas Ringer 2026"
+   "checkin": "2027-01-15",
+   "checkout": "2027-01-17",
+   "shoot": "2027 USA Archery TSAA State Indoor Championships"
   },
   {
    "key": "colorado springs, co",
    "city": "Colorado Springs",
    "state": "CO",
-   "checkin": "2026-12-06",
-   "checkout": "2026-12-07",
-   "shoot": "USA Archery Colorado 3D Indoor Buckle Series #2"
+   "checkin": "2026-12-18",
+   "checkout": "2026-12-19",
+   "shoot": "2026 Colorado JOAD Indoor Buckle Series Event #3"
   },
   {
    "key": "columbus, ne",
@@ -602,14 +594,6 @@
    "shoot": "Knox Archery-2"
   },
   {
-   "key": "hudson, ma",
-   "city": "Hudson",
-   "state": "MA",
-   "checkin": "2026-12-06",
-   "checkout": "2026-12-07",
-   "shoot": "2026 Riverside Festivus"
-  },
-  {
    "key": "indianapolis, in",
    "city": "Indianapolis",
    "state": "IN",
@@ -640,6 +624,14 @@
    "checkin": "2027-02-12",
    "checkout": "2027-02-13",
    "shoot": "2027 USA Archery Tennessee JOAD State Indoor Championship"
+  },
+  {
+   "key": "johnson city, tx",
+   "city": "Johnson City",
+   "state": "TX",
+   "checkin": "2027-06-04",
+   "checkout": "2027-06-06",
+   "shoot": "Fredericksburg Archery Club"
   },
   {
    "key": "kaufman, tx",
@@ -685,9 +677,9 @@
    "key": "laredo, tx",
    "city": "Laredo",
    "state": "TX",
-   "checkin": "2026-12-06",
-   "checkout": "2026-12-07",
-   "shoot": "Arena Archery-2"
+   "checkin": "2027-01-22",
+   "checkout": "2027-01-24",
+   "shoot": "Arena Archery-3"
   },
   {
    "key": "las vegas, nv",
@@ -869,9 +861,9 @@
    "key": "newark, de",
    "city": "Newark",
    "state": "DE",
-   "checkin": "2026-12-06",
-   "checkout": "2026-12-07",
-   "shoot": "NC100 Hollyfest - Classic Prep"
+   "checkin": "2027-02-19",
+   "checkout": "2027-02-20",
+   "shoot": "NC100 Polar Vortex Shoot"
   },
   {
    "key": "newberry, fl",
@@ -965,9 +957,9 @@
    "key": "ozone park, ny",
    "city": "Ozone Park",
    "state": "NY",
-   "checkin": "2026-12-06",
-   "checkout": "2026-12-07",
-   "shoot": "Pro Line Winter Open"
+   "checkin": "2027-02-26",
+   "checkout": "2027-02-28",
+   "shoot": "2027 NYSAA Indoor Championship - Proline Archery Lanes"
   },
   {
    "key": "paige, tx",
@@ -1133,9 +1125,9 @@
    "key": "san antonio, tx",
    "city": "San Antonio",
    "state": "TX",
-   "checkin": "2026-12-06",
-   "checkout": "2026-12-07",
-   "shoot": "Mission Ridge-2"
+   "checkin": "2027-01-28",
+   "checkout": "2027-01-31",
+   "shoot": "Buck & Doe's-1"
   },
   {
    "key": "sharpsville, pa",
@@ -1261,9 +1253,9 @@
    "key": "weatherford, tx",
    "city": "Weatherford",
    "state": "TX",
-   "checkin": "2026-12-06",
-   "checkout": "2026-12-07",
-   "shoot": "Fort Grard Guns & Archery-2"
+   "checkin": "2027-01-07",
+   "checkout": "2027-01-10",
+   "shoot": "Fort Grard Guns & Archery-3"
   },
   {
    "key": "west bloomfield township, mi",
@@ -1288,14 +1280,6 @@
    "checkin": "2027-02-12",
    "checkout": "2027-02-14",
    "shoot": "2027 NYSAA Indoor Championship - West Falls"
-  },
-  {
-   "key": "westfield, in",
-   "city": "Westfield",
-   "state": "IN",
-   "checkin": "2026-12-06",
-   "checkout": "2026-12-07",
-   "shoot": "Hoosier 690 Pro/Am 2026"
   },
   {
    "key": "wheaton, il",
@@ -1325,9 +1309,9 @@
    "key": "yukon, ok",
    "city": "Yukon",
    "state": "OK",
-   "checkin": "2026-12-06",
-   "checkout": "2026-12-07",
-   "shoot": "Frozen Okie 2026"
+   "checkin": "2027-03-04",
+   "checkout": "2027-03-06",
+   "shoot": "Oklahoma Indoor Series Event # 4"
   }
  ]
 }
