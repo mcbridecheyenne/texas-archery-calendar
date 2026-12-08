@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -738,6 +738,14 @@
    "shoot": "Welcome Winter"
   },
   {
+   "key": "manchester, ct",
+   "city": "Manchester",
+   "state": "CT",
+   "checkin": "2027-06-05",
+   "checkout": "2027-06-06",
+   "shoot": "2027 USA Archery Connecticut State Outdoor Championship"
+  },
+  {
    "key": "manhattan, ks",
    "city": "Manhattan",
    "state": "KS",
@@ -1285,9 +1293,9 @@
    "key": "wheaton, il",
    "city": "Wheaton",
    "state": "IL",
-   "checkin": "2027-02-18",
-   "checkout": "2027-02-19",
-   "shoot": "2027 USA Archery JOAD Indoor Nationals - IL"
+   "checkin": "2027-02-13",
+   "checkout": "2027-02-14",
+   "shoot": "2027 ITAA State Indoor Championship - 25M Round"
   },
   {
    "key": "wingate, in",
