@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -21,9 +21,9 @@
    "key": "albuquerque, nm",
    "city": "Albuquerque",
    "state": "NM",
-   "checkin": "2027-02-25",
-   "checkout": "2027-02-27",
-   "shoot": "2027 USA Archery JOAD Indoor Nationals - NM"
+   "checkin": "2027-01-22",
+   "checkout": "2027-01-23",
+   "shoot": "Southwest Indoor Sectionals & National Series 2027 - Hit or Miss Archery Center"
   },
   {
    "key": "allen, tx",
@@ -104,6 +104,14 @@
    "checkin": "2027-02-12",
    "checkout": "2027-02-13",
    "shoot": "2027 USA Archery Oregon State and JOAD Indoor Championship"
+  },
+  {
+   "key": "bismarck, nd",
+   "city": "Bismarck",
+   "state": "ND",
+   "checkin": "2027-01-15",
+   "checkout": "2027-01-16",
+   "shoot": "2027 USA Archery North Dakota State JOAD Indoor Championship"
   },
   {
    "key": "boerne, tx",
@@ -232,14 +240,6 @@
    "checkin": "2026-12-11",
    "checkout": "2026-12-13",
    "shoot": "The Frostbite JOAD"
-  },
-  {
-   "key": "cherry valley, ca",
-   "city": "Cherry Valley",
-   "state": "CA",
-   "checkin": "2027-01-29",
-   "checkout": "2027-01-31",
-   "shoot": "Southwest Indoor Sectionals & National Series 2027 - Cherry Valley Bowhunters"
   },
   {
    "key": "chester, tx",
@@ -458,6 +458,14 @@
    "shoot": "2027 Archer's Cup"
   },
   {
+   "key": "friant, ca",
+   "city": "Friant",
+   "state": "CA",
+   "checkin": "2027-04-16",
+   "checkout": "2027-04-18",
+   "shoot": "BTB & NFAA 1-Arrow 3D National Championship 2027"
+  },
+  {
    "key": "frisco, tx",
    "city": "Frisco",
    "state": "TX",
@@ -602,14 +610,6 @@
    "shoot": "Rushmore Rumble & Indoor World Series 2027"
   },
   {
-   "key": "ishpeming, mi",
-   "city": "Ishpeming",
-   "state": "MI",
-   "checkin": "2027-01-29",
-   "checkout": "2027-01-31",
-   "shoot": "Great Lakes Indoor Sectionals & National Series 2027 - Straight Line Archery"
-  },
-  {
    "key": "jacksonville, fl",
    "city": "Jacksonville",
    "state": "FL",
@@ -664,6 +664,14 @@
    "checkin": "2027-01-21",
    "checkout": "2027-01-23",
    "shoot": "Nocked & Loaded-2"
+  },
+  {
+   "key": "kirkland, wa",
+   "city": "Kirkland",
+   "state": "WA",
+   "checkin": "2027-02-05",
+   "checkout": "2027-02-07",
+   "shoot": "2027 USA Archery Washington State and JOAD Indoor Championship"
   },
   {
    "key": "lancaster, pa",
@@ -810,6 +818,14 @@
    "shoot": "Southwest Indoor Sectionals & National Series 2027 - Timber Mesa Outdoors (Mesa)"
   },
   {
+   "key": "monmouth junction, nj",
+   "city": "Monmouth Junction",
+   "state": "NJ",
+   "checkin": "2027-01-29",
+   "checkout": "2027-01-30",
+   "shoot": "2027 USA Archery New Jersey State JOAD Indoor Championship"
+  },
+  {
    "key": "monroe, wa",
    "city": "Monroe",
    "state": "WA",
@@ -912,14 +928,6 @@
    "checkin": "2027-01-28",
    "checkout": "2027-01-31",
    "shoot": "Southeast Indoor Sectionals & National Series 2027 - Lee County Archers"
-  },
-  {
-   "key": "noti, or",
-   "city": "Noti",
-   "state": "OR",
-   "checkin": "2027-01-29",
-   "checkout": "2027-01-31",
-   "shoot": "Northwest Indoor Sectionals & National Series 2027 - Cascadian Bowmen"
   },
   {
    "key": "oklahoma city, ok",
@@ -1090,12 +1098,28 @@
    "shoot": "Southern Indoor Sectionals & National Series 2027 - Cinnamon Creek Ranch"
   },
   {
+   "key": "rochester, nh",
+   "city": "Rochester",
+   "state": "NH",
+   "checkin": "2027-02-26",
+   "checkout": "2027-02-28",
+   "shoot": "New England Indoor Sectionals & National Series 2027 - Coyote Creek Archery"
+  },
+  {
    "key": "rockford, mn",
    "city": "Rockford",
    "state": "MN",
    "checkin": "2027-02-18",
    "checkout": "2027-02-20",
    "shoot": "2027 USA Archery JOAD Indoor Nationals - MN"
+  },
+  {
+   "key": "rockvale, tn",
+   "city": "Rockvale",
+   "state": "TN",
+   "checkin": "2027-01-28",
+   "checkout": "2027-01-31",
+   "shoot": "Southeast Indoor Sectionals & National Series 2027 - Timberwolf Archery & Outdoors"
   },
   {
    "key": "ropesville, tx",
@@ -1170,6 +1194,14 @@
    "shoot": "Northwest Indoor Sectionals & National Series 2027 - Kenai Penisula Archers"
   },
   {
+   "key": "springfield, mo",
+   "city": "Springfield",
+   "state": "MO",
+   "checkin": "2027-01-09",
+   "checkout": "2027-01-10",
+   "shoot": "2027 USA Archery Missouri State and JOAD Indoor Championship South Location - Springfield"
+  },
+  {
    "key": "st. louis, mo",
    "city": "St. Louis",
    "state": "MO",
@@ -1242,6 +1274,14 @@
    "shoot": "Griffin Archery-2"
   },
   {
+   "key": "vernal, ut",
+   "city": "Vernal",
+   "state": "UT",
+   "checkin": "2027-01-28",
+   "checkout": "2027-01-31",
+   "shoot": "Southwest Indoor Sectionals & National Series 2027 - Wolf Pack Archery"
+  },
+  {
    "key": "waelder, tx",
    "city": "Waelder",
    "state": "TX",
@@ -1293,9 +1333,9 @@
    "key": "wheaton, il",
    "city": "Wheaton",
    "state": "IL",
-   "checkin": "2027-02-13",
-   "checkout": "2027-02-14",
-   "shoot": "2027 ITAA State Indoor Championship - 25M Round"
+   "checkin": "2027-02-11",
+   "checkout": "2027-02-12",
+   "shoot": "2027 ITAA JOAD Indoor Championship - 18M Round NORTH"
   },
   {
    "key": "wingate, in",
