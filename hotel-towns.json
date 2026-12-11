@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -199,7 +199,7 @@
    "state": "TX",
    "checkin": "2027-01-07",
    "checkout": "2027-01-09",
-   "shoot": "On Target Archery-2"
+   "shoot": "TFAA On Target Archery-2"
   },
   {
    "key": "canyon lake, tx",
@@ -469,7 +469,7 @@
    "key": "frisco, tx",
    "city": "Frisco",
    "state": "TX",
-   "checkin": "2026-12-10",
+   "checkin": "2026-12-11",
    "checkout": "2026-12-13",
    "shoot": "Texans Archery Club-2"
   },
@@ -861,7 +861,7 @@
    "key": "new braunfels, tx",
    "city": "New Braunfels",
    "state": "TX",
-   "checkin": "2026-12-10",
+   "checkin": "2026-12-11",
    "checkout": "2026-12-13",
    "shoot": "Archery HQ-2"
   },
