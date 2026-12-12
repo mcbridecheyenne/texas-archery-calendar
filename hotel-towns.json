@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -37,7 +37,7 @@
    "key": "alvarado, tx",
    "city": "Alvarado",
    "state": "TX",
-   "checkin": "2026-12-11",
+   "checkin": "2026-12-12",
    "checkout": "2026-12-13",
    "shoot": "Alvarado Archery-1"
   },
@@ -237,7 +237,7 @@
    "key": "centreville, va",
    "city": "Centreville",
    "state": "VA",
-   "checkin": "2026-12-11",
+   "checkin": "2026-12-12",
    "checkout": "2026-12-13",
    "shoot": "The Frostbite JOAD"
   },
@@ -469,7 +469,7 @@
    "key": "frisco, tx",
    "city": "Frisco",
    "state": "TX",
-   "checkin": "2026-12-11",
+   "checkin": "2026-12-12",
    "checkout": "2026-12-13",
    "shoot": "Texans Archery Club-2"
   },
@@ -861,7 +861,7 @@
    "key": "new braunfels, tx",
    "city": "New Braunfels",
    "state": "TX",
-   "checkin": "2026-12-11",
+   "checkin": "2026-12-12",
    "checkout": "2026-12-13",
    "shoot": "Archery HQ-2"
   },
@@ -941,8 +941,8 @@
    "key": "orange grove, tx",
    "city": "Orange Grove",
    "state": "TX",
-   "checkin": "2026-12-11",
-   "checkout": "2026-12-12",
+   "checkin": "2026-12-12",
+   "checkout": "2026-12-13",
    "shoot": "Dark Horse Archery-2"
   },
   {
@@ -957,7 +957,7 @@
    "key": "oro valley, az",
    "city": "Oro Valley",
    "state": "AZ",
-   "checkin": "2026-12-11",
+   "checkin": "2026-12-12",
    "checkout": "2026-12-13",
    "shoot": "2027 Winter 1440 Round (The old FITA Round)"
   },
@@ -1181,8 +1181,8 @@
    "key": "simpsonville, ky",
    "city": "Simpsonville",
    "state": "KY",
-   "checkin": "2026-12-11",
-   "checkout": "2026-12-12",
+   "checkin": "2026-12-12",
+   "checkout": "2026-12-13",
    "shoot": "2026 Louisville Open"
   },
   {
@@ -1213,8 +1213,8 @@
    "key": "statesboro, ga",
    "city": "Statesboro",
    "state": "GA",
-   "checkin": "2026-12-11",
-   "checkout": "2026-12-12",
+   "checkin": "2026-12-12",
+   "checkout": "2026-12-13",
    "shoot": "2027 USA Archery GAA State 25M Championship"
   },
   {
@@ -1269,7 +1269,7 @@
    "key": "tyler, tx",
    "city": "Tyler",
    "state": "TX",
-   "checkin": "2026-12-11",
+   "checkin": "2026-12-12",
    "checkout": "2026-12-13",
    "shoot": "Griffin Archery-2"
   },
