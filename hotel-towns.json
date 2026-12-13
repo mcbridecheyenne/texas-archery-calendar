@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -37,8 +37,8 @@
    "key": "alvarado, tx",
    "city": "Alvarado",
    "state": "TX",
-   "checkin": "2026-12-12",
-   "checkout": "2026-12-13",
+   "checkin": "2026-12-13",
+   "checkout": "2026-12-14",
    "shoot": "Alvarado Archery-1"
   },
   {
@@ -104,6 +104,14 @@
    "checkin": "2027-02-12",
    "checkout": "2027-02-13",
    "shoot": "2027 USA Archery Oregon State and JOAD Indoor Championship"
+  },
+  {
+   "key": "bentonville, ar",
+   "city": "Bentonville",
+   "state": "AR",
+   "checkin": "2027-06-10",
+   "checkout": "2027-06-13",
+   "shoot": "2027 USA Archery Arkansas State Outdoor Championship"
   },
   {
    "key": "bismarck, nd",
@@ -237,8 +245,8 @@
    "key": "centreville, va",
    "city": "Centreville",
    "state": "VA",
-   "checkin": "2026-12-12",
-   "checkout": "2026-12-13",
+   "checkin": "2026-12-13",
+   "checkout": "2026-12-14",
    "shoot": "The Frostbite JOAD"
   },
   {
@@ -469,8 +477,8 @@
    "key": "frisco, tx",
    "city": "Frisco",
    "state": "TX",
-   "checkin": "2026-12-12",
-   "checkout": "2026-12-13",
+   "checkin": "2026-12-13",
+   "checkout": "2026-12-14",
    "shoot": "Texans Archery Club-2"
   },
   {
@@ -725,8 +733,8 @@
    "key": "long beach, ca",
    "city": "Long Beach",
    "state": "CA",
-   "checkin": "2026-12-12",
-   "checkout": "2026-12-13",
+   "checkin": "2026-12-13",
+   "checkout": "2026-12-14",
    "shoot": "December 2026 SFTA Long Beach Qualifier"
   },
   {
@@ -861,8 +869,8 @@
    "key": "new braunfels, tx",
    "city": "New Braunfels",
    "state": "TX",
-   "checkin": "2026-12-12",
-   "checkout": "2026-12-13",
+   "checkin": "2026-12-13",
+   "checkout": "2026-12-14",
    "shoot": "Archery HQ-2"
   },
   {
@@ -941,9 +949,9 @@
    "key": "orange grove, tx",
    "city": "Orange Grove",
    "state": "TX",
-   "checkin": "2026-12-12",
-   "checkout": "2026-12-13",
-   "shoot": "Dark Horse Archery-2"
+   "checkin": "2027-01-08",
+   "checkout": "2027-01-09",
+   "shoot": "Dark Horse Archery-3"
   },
   {
    "key": "orlando, fl",
@@ -957,8 +965,8 @@
    "key": "oro valley, az",
    "city": "Oro Valley",
    "state": "AZ",
-   "checkin": "2026-12-12",
-   "checkout": "2026-12-13",
+   "checkin": "2026-12-13",
+   "checkout": "2026-12-14",
    "shoot": "2027 Winter 1440 Round (The old FITA Round)"
   },
   {
@@ -1178,14 +1186,6 @@
    "shoot": "Southwest Indoor Sectionals & National Series 2027 - Timber Mesa Outdoors (Show Low)"
   },
   {
-   "key": "simpsonville, ky",
-   "city": "Simpsonville",
-   "state": "KY",
-   "checkin": "2026-12-12",
-   "checkout": "2026-12-13",
-   "shoot": "2026 Louisville Open"
-  },
-  {
    "key": "soldotna, ak",
    "city": "Soldotna",
    "state": "AK",
@@ -1213,9 +1213,9 @@
    "key": "statesboro, ga",
    "city": "Statesboro",
    "state": "GA",
-   "checkin": "2026-12-12",
-   "checkout": "2026-12-13",
-   "shoot": "2027 USA Archery GAA State 25M Championship"
+   "checkin": "2027-02-26",
+   "checkout": "2027-02-27",
+   "shoot": "2027 USA Archery GAA State JOAD 18M Championship"
   },
   {
    "key": "tampa, fl",
@@ -1269,8 +1269,8 @@
    "key": "tyler, tx",
    "city": "Tyler",
    "state": "TX",
-   "checkin": "2026-12-12",
-   "checkout": "2026-12-13",
+   "checkin": "2026-12-13",
+   "checkout": "2026-12-14",
    "shoot": "Griffin Archery-2"
   },
   {
