@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -37,9 +37,9 @@
    "key": "alvarado, tx",
    "city": "Alvarado",
    "state": "TX",
-   "checkin": "2026-12-13",
-   "checkout": "2026-12-14",
-   "shoot": "Alvarado Archery-1"
+   "checkin": "2027-02-26",
+   "checkout": "2027-02-28",
+   "shoot": "Alvarado Archery-2"
   },
   {
    "key": "amarillo, tx",
@@ -240,14 +240,6 @@
    "checkin": "2027-01-28",
    "checkout": "2027-01-31",
    "shoot": "2027 SCAA State Indoor Round Championship @Keowee Bowmen"
-  },
-  {
-   "key": "centreville, va",
-   "city": "Centreville",
-   "state": "VA",
-   "checkin": "2026-12-13",
-   "checkout": "2026-12-14",
-   "shoot": "The Frostbite JOAD"
   },
   {
    "key": "chester, tx",
@@ -477,9 +469,9 @@
    "key": "frisco, tx",
    "city": "Frisco",
    "state": "TX",
-   "checkin": "2026-12-13",
-   "checkout": "2026-12-14",
-   "shoot": "Texans Archery Club-2"
+   "checkin": "2027-01-22",
+   "checkout": "2027-01-24",
+   "shoot": "Arjun Archery-2"
   },
   {
    "key": "front royal, va",
@@ -730,14 +722,6 @@
    "shoot": "TRU Ball Pro/Am"
   },
   {
-   "key": "long beach, ca",
-   "city": "Long Beach",
-   "state": "CA",
-   "checkin": "2026-12-13",
-   "checkout": "2026-12-14",
-   "shoot": "December 2026 SFTA Long Beach Qualifier"
-  },
-  {
    "key": "lunenburg, ma",
    "city": "Lunenburg",
    "state": "MA",
@@ -866,14 +850,6 @@
    "shoot": "Great Lakes Indoor Sectionals & National Series 2027 - Muskegon Bowmen"
   },
   {
-   "key": "new braunfels, tx",
-   "city": "New Braunfels",
-   "state": "TX",
-   "checkin": "2026-12-13",
-   "checkout": "2026-12-14",
-   "shoot": "Archery HQ-2"
-  },
-  {
    "key": "new iberia, la",
    "city": "New Iberia",
    "state": "LA",
@@ -960,14 +936,6 @@
    "checkin": "2027-01-22",
    "checkout": "2027-01-24",
    "shoot": "Southeast Indoor Sectionals & National Series 2027 - East River Archery Club"
-  },
-  {
-   "key": "oro valley, az",
-   "city": "Oro Valley",
-   "state": "AZ",
-   "checkin": "2026-12-13",
-   "checkout": "2026-12-14",
-   "shoot": "2027 Winter 1440 Round (The old FITA Round)"
   },
   {
    "key": "owenton, ky",
@@ -1269,9 +1237,9 @@
    "key": "tyler, tx",
    "city": "Tyler",
    "state": "TX",
-   "checkin": "2026-12-13",
-   "checkout": "2026-12-14",
-   "shoot": "Griffin Archery-2"
+   "checkin": "2027-02-19",
+   "checkout": "2027-02-21",
+   "shoot": "Griffin Archery-3"
   },
   {
    "key": "vernal, ut",
