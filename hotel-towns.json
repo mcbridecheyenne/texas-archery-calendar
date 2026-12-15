@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -216,6 +216,14 @@
    "checkin": "2026-12-17",
    "checkout": "2026-12-20",
    "shoot": "Archers Haven-2"
+  },
+  {
+   "key": "carthage, tx",
+   "city": "Carthage",
+   "state": "TX",
+   "checkin": "2027-01-28",
+   "checkout": "2027-01-30",
+   "shoot": "2027 Shooting Sports Indoor Archery Meet"
   },
   {
    "key": "cedaredge, co",
