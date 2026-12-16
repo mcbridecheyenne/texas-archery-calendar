@@ -822,7 +822,7 @@
    "city": "Monmouth Junction",
    "state": "NJ",
    "checkin": "2027-01-29",
-   "checkout": "2027-01-30",
+   "checkout": "2027-01-31",
    "shoot": "2027 USA Archery New Jersey State JOAD Indoor Championship"
   },
   {
@@ -920,6 +920,14 @@
    "checkin": "2027-01-28",
    "checkout": "2027-01-31",
    "shoot": "Southeast Indoor Sectionals & National Series 2027 - Lee County Archers"
+  },
+  {
+   "key": "north yarmouth, me",
+   "city": "North Yarmouth",
+   "state": "ME",
+   "checkin": "2027-02-26",
+   "checkout": "2027-02-28",
+   "shoot": "New England Indoor Sectionals & National Series 2027 - Lakeside Archery"
   },
   {
    "key": "oklahoma city, ok",
@@ -1183,7 +1191,7 @@
    "state": "MO",
    "checkin": "2027-01-15",
    "checkout": "2027-01-17",
-   "shoot": "2027 Missouri State and JOAD Indoor Championship East Location - St. Louis"
+   "shoot": "2027 USA Archery Missouri State and JOAD Indoor Championship East Location - St. Louis"
   },
   {
    "key": "statesboro, ga",
