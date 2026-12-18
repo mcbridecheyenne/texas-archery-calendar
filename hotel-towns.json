@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -213,7 +213,7 @@
    "key": "canyon lake, tx",
    "city": "Canyon Lake",
    "state": "TX",
-   "checkin": "2026-12-17",
+   "checkin": "2026-12-18",
    "checkout": "2026-12-20",
    "shoot": "Archers Haven-2"
   },
@@ -333,7 +333,7 @@
    "key": "des moines, ia",
    "city": "Des Moines",
    "state": "IA",
-   "checkin": "2026-12-17",
+   "checkin": "2026-12-18",
    "checkout": "2026-12-20",
    "shoot": "Iowa Pro Am Archery Tournament"
   },
@@ -709,7 +709,7 @@
    "key": "lawrenceburg, ky",
    "city": "Lawrenceburg",
    "state": "KY",
-   "checkin": "2026-12-17",
+   "checkin": "2026-12-18",
    "checkout": "2026-12-19",
    "shoot": "Anderson Archery Winter Classic 2026"
   },
@@ -893,7 +893,7 @@
    "key": "newport news, va",
    "city": "Newport News",
    "state": "VA",
-   "checkin": "2026-12-17",
+   "checkin": "2026-12-18",
    "checkout": "2026-12-19",
    "shoot": "Jolly Jingle Shot Jamboree"
   },
