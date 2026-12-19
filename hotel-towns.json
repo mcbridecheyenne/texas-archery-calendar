@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -133,7 +133,7 @@
    "key": "borger, tx",
    "city": "Borger",
    "state": "TX",
-   "checkin": "2026-12-18",
+   "checkin": "2026-12-19",
    "checkout": "2026-12-20",
    "shoot": "Canadian River Archery and Gun Club-1"
   },
@@ -213,7 +213,7 @@
    "key": "canyon lake, tx",
    "city": "Canyon Lake",
    "state": "TX",
-   "checkin": "2026-12-18",
+   "checkin": "2026-12-19",
    "checkout": "2026-12-20",
    "shoot": "Archers Haven-2"
   },
@@ -293,8 +293,8 @@
    "key": "colorado springs, co",
    "city": "Colorado Springs",
    "state": "CO",
-   "checkin": "2026-12-18",
-   "checkout": "2026-12-19",
+   "checkin": "2026-12-19",
+   "checkout": "2026-12-20",
    "shoot": "2026 Colorado JOAD Indoor Buckle Series Event #3"
   },
   {
@@ -333,7 +333,7 @@
    "key": "des moines, ia",
    "city": "Des Moines",
    "state": "IA",
-   "checkin": "2026-12-18",
+   "checkin": "2026-12-19",
    "checkout": "2026-12-20",
    "shoot": "Iowa Pro Am Archery Tournament"
   },
@@ -381,7 +381,7 @@
    "key": "edna, tx",
    "city": "Edna",
    "state": "TX",
-   "checkin": "2026-12-18",
+   "checkin": "2026-12-19",
    "checkout": "2026-12-20",
    "shoot": "STX Archery & Outdoors-2"
   },
@@ -453,7 +453,7 @@
    "key": "fort worth, tx",
    "city": "Fort Worth",
    "state": "TX",
-   "checkin": "2026-12-18",
+   "checkin": "2026-12-19",
    "checkout": "2026-12-20",
    "shoot": "Legacy Archery-2"
   },
@@ -709,8 +709,8 @@
    "key": "lawrenceburg, ky",
    "city": "Lawrenceburg",
    "state": "KY",
-   "checkin": "2026-12-18",
-   "checkout": "2026-12-19",
+   "checkin": "2026-12-19",
+   "checkout": "2026-12-20",
    "shoot": "Anderson Archery Winter Classic 2026"
   },
   {
@@ -893,8 +893,8 @@
    "key": "newport news, va",
    "city": "Newport News",
    "state": "VA",
-   "checkin": "2026-12-18",
-   "checkout": "2026-12-19",
+   "checkin": "2026-12-19",
+   "checkout": "2026-12-20",
    "shoot": "Jolly Jingle Shot Jamboree"
   },
   {
@@ -1080,6 +1080,14 @@
    "checkin": "2027-01-22",
    "checkout": "2027-01-25",
    "shoot": "Southwest Indoor Sectionals & National Series 2027 - South Bay Archery Lessons"
+  },
+  {
+   "key": "reno, nv",
+   "city": "Reno",
+   "state": "NV",
+   "checkin": "2027-03-06",
+   "checkout": "2027-03-07",
+   "shoot": "2027 USA Archery Nevada State and JOAD Indoor Championships - North Location"
   },
   {
    "key": "roanoke, tx",
