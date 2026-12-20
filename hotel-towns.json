@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -133,8 +133,8 @@
    "key": "borger, tx",
    "city": "Borger",
    "state": "TX",
-   "checkin": "2026-12-19",
-   "checkout": "2026-12-20",
+   "checkin": "2026-12-20",
+   "checkout": "2026-12-21",
    "shoot": "Canadian River Archery and Gun Club-1"
   },
   {
@@ -213,8 +213,8 @@
    "key": "canyon lake, tx",
    "city": "Canyon Lake",
    "state": "TX",
-   "checkin": "2026-12-19",
-   "checkout": "2026-12-20",
+   "checkin": "2026-12-20",
+   "checkout": "2026-12-21",
    "shoot": "Archers Haven-2"
   },
   {
@@ -261,8 +261,8 @@
    "key": "chicago, il",
    "city": "Chicago",
    "state": "IL",
-   "checkin": "2026-12-19",
-   "checkout": "2026-12-20",
+   "checkin": "2026-12-20",
+   "checkout": "2026-12-21",
    "shoot": "North Side Archery Club: December 2026 USA Archery JOAD/AAP Indoor Pin Shoot"
   },
   {
@@ -293,9 +293,9 @@
    "key": "colorado springs, co",
    "city": "Colorado Springs",
    "state": "CO",
-   "checkin": "2026-12-19",
-   "checkout": "2026-12-20",
-   "shoot": "2026 Colorado JOAD Indoor Buckle Series Event #3"
+   "checkin": "2027-01-16",
+   "checkout": "2027-01-17",
+   "shoot": "2026 USA Archery Colorado 3D Indoor Buckle Series #3"
   },
   {
    "key": "columbus, ne",
@@ -333,8 +333,8 @@
    "key": "des moines, ia",
    "city": "Des Moines",
    "state": "IA",
-   "checkin": "2026-12-19",
-   "checkout": "2026-12-20",
+   "checkin": "2026-12-20",
+   "checkout": "2026-12-21",
    "shoot": "Iowa Pro Am Archery Tournament"
   },
   {
@@ -381,8 +381,8 @@
    "key": "edna, tx",
    "city": "Edna",
    "state": "TX",
-   "checkin": "2026-12-19",
-   "checkout": "2026-12-20",
+   "checkin": "2026-12-20",
+   "checkout": "2026-12-21",
    "shoot": "STX Archery & Outdoors-2"
   },
   {
@@ -453,8 +453,8 @@
    "key": "fort worth, tx",
    "city": "Fort Worth",
    "state": "TX",
-   "checkin": "2026-12-19",
-   "checkout": "2026-12-20",
+   "checkin": "2026-12-20",
+   "checkout": "2026-12-21",
    "shoot": "Legacy Archery-2"
   },
   {
@@ -706,14 +706,6 @@
    "shoot": "Southwest Indoor Sectionals & National Series 2027 - Impact Archery"
   },
   {
-   "key": "lawrenceburg, ky",
-   "city": "Lawrenceburg",
-   "state": "KY",
-   "checkin": "2026-12-19",
-   "checkout": "2026-12-20",
-   "shoot": "Anderson Archery Winter Classic 2026"
-  },
-  {
    "key": "liberty hill, tx",
    "city": "Liberty Hill",
    "state": "TX",
@@ -741,8 +733,8 @@
    "key": "madison, nc",
    "city": "madison",
    "state": "NC",
-   "checkin": "2026-12-19",
-   "checkout": "2026-12-20",
+   "checkin": "2026-12-20",
+   "checkout": "2026-12-21",
    "shoot": "Welcome Winter"
   },
   {
@@ -869,8 +861,8 @@
    "key": "new tripoli, pa",
    "city": "New Tripoli",
    "state": "PA",
-   "checkin": "2026-12-19",
-   "checkout": "2026-12-20",
+   "checkin": "2026-12-20",
+   "checkout": "2026-12-21",
    "shoot": "Ontelaunee Jack Frost Jubilee 18m Indoor"
   },
   {
@@ -888,14 +880,6 @@
    "checkin": "2027-01-01",
    "checkout": "2027-01-03",
    "shoot": "2027 USA Archery Florida State Indoor Championship"
-  },
-  {
-   "key": "newport news, va",
-   "city": "Newport News",
-   "state": "VA",
-   "checkin": "2026-12-19",
-   "checkout": "2026-12-20",
-   "shoot": "Jolly Jingle Shot Jamboree"
   },
   {
    "key": "noblesville, in",
@@ -1229,8 +1213,8 @@
    "key": "thomaston, ct",
    "city": "Thomaston",
    "state": "CT",
-   "checkin": "2026-12-19",
-   "checkout": "2026-12-20",
+   "checkin": "2026-12-20",
+   "checkout": "2026-12-21",
    "shoot": "Clock Tower Series #3"
   },
   {
