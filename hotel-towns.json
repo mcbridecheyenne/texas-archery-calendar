@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -133,9 +133,9 @@
    "key": "borger, tx",
    "city": "Borger",
    "state": "TX",
-   "checkin": "2026-12-20",
-   "checkout": "2026-12-21",
-   "shoot": "Canadian River Archery and Gun Club-1"
+   "checkin": "2027-01-08",
+   "checkout": "2027-01-10",
+   "shoot": "Canadian River Archery and Gun Club-2"
   },
   {
    "key": "broomfield, co",
@@ -213,9 +213,9 @@
    "key": "canyon lake, tx",
    "city": "Canyon Lake",
    "state": "TX",
-   "checkin": "2026-12-20",
-   "checkout": "2026-12-21",
-   "shoot": "Archers Haven-2"
+   "checkin": "2027-01-15",
+   "checkout": "2027-01-17",
+   "shoot": "Southern Indoor Sectionals & National Series 2027"
   },
   {
    "key": "carthage, tx",
@@ -256,14 +256,6 @@
    "checkin": "2027-05-12",
    "checkout": "2027-05-16",
    "shoot": "Chester Classic and IBO Trad Championship"
-  },
-  {
-   "key": "chicago, il",
-   "city": "Chicago",
-   "state": "IL",
-   "checkin": "2026-12-20",
-   "checkout": "2026-12-21",
-   "shoot": "North Side Archery Club: December 2026 USA Archery JOAD/AAP Indoor Pin Shoot"
   },
   {
    "key": "chula vista, ca",
@@ -333,9 +325,9 @@
    "key": "des moines, ia",
    "city": "Des Moines",
    "state": "IA",
-   "checkin": "2026-12-20",
-   "checkout": "2026-12-21",
-   "shoot": "Iowa Pro Am Archery Tournament"
+   "checkin": "2027-01-28",
+   "checkout": "2027-01-31",
+   "shoot": "Midwest Indoor Sectionals & National Series 2027 - Grand View University"
   },
   {
    "key": "dewey, ok",
@@ -381,9 +373,9 @@
    "key": "edna, tx",
    "city": "Edna",
    "state": "TX",
-   "checkin": "2026-12-20",
-   "checkout": "2026-12-21",
-   "shoot": "STX Archery & Outdoors-2"
+   "checkin": "2027-01-29",
+   "checkout": "2027-01-31",
+   "shoot": "STX Archery & Outdoors-3"
   },
   {
    "key": "el dorado, ar",
@@ -453,9 +445,9 @@
    "key": "fort worth, tx",
    "city": "Fort Worth",
    "state": "TX",
-   "checkin": "2026-12-20",
-   "checkout": "2026-12-21",
-   "shoot": "Legacy Archery-2"
+   "checkin": "2027-01-29",
+   "checkout": "2027-01-31",
+   "shoot": "Legacy Archery-3"
   },
   {
    "key": "foxboro, ma",
@@ -730,14 +722,6 @@
    "shoot": "2027 Lunenie Star FITA"
   },
   {
-   "key": "madison, nc",
-   "city": "madison",
-   "state": "NC",
-   "checkin": "2026-12-20",
-   "checkout": "2026-12-21",
-   "shoot": "Welcome Winter"
-  },
-  {
    "key": "manchester, ct",
    "city": "Manchester",
    "state": "CT",
@@ -856,14 +840,6 @@
    "checkin": "2027-01-15",
    "checkout": "2027-01-17",
    "shoot": "Southern Indoor Sectionals & National Series 2027 - Bayou Bowmen"
-  },
-  {
-   "key": "new tripoli, pa",
-   "city": "New Tripoli",
-   "state": "PA",
-   "checkin": "2026-12-20",
-   "checkout": "2026-12-21",
-   "shoot": "Ontelaunee Jack Frost Jubilee 18m Indoor"
   },
   {
    "key": "newark, de",
@@ -1213,9 +1189,9 @@
    "key": "thomaston, ct",
    "city": "Thomaston",
    "state": "CT",
-   "checkin": "2026-12-20",
-   "checkout": "2026-12-21",
-   "shoot": "Clock Tower Series #3"
+   "checkin": "2027-01-08",
+   "checkout": "2027-01-10",
+   "shoot": "2027 Clock Tower Series #4"
   },
   {
    "key": "tigard, or",
@@ -1256,6 +1232,14 @@
    "checkin": "2027-01-28",
    "checkout": "2027-01-31",
    "shoot": "Southwest Indoor Sectionals & National Series 2027 - Wolf Pack Archery"
+  },
+  {
+   "key": "wabash, in",
+   "city": "Wabash",
+   "state": "IN",
+   "checkin": "2027-06-18",
+   "checkout": "2027-06-20",
+   "shoot": "Midwest Classic Trail Shoot 2027"
   },
   {
    "key": "waelder, tx",
