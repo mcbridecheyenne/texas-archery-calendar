@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -386,6 +386,14 @@
    "shoot": "2027 USA Archery Arkansas State Indoor Championship"
   },
   {
+   "key": "endicott, ny",
+   "city": "Endicott",
+   "state": "NY",
+   "checkin": "2027-03-13",
+   "checkout": "2027-03-14",
+   "shoot": "2027 USA Archery New York State Indoor Championship - Neil's Archery (Endicott)"
+  },
+  {
    "key": "evansville, in",
    "city": "Evansville",
    "state": "IN",
@@ -602,6 +610,14 @@
    "shoot": "Knox Archery-2"
   },
   {
+   "key": "hudson, ma",
+   "city": "Hudson",
+   "state": "MA",
+   "checkin": "2027-05-21",
+   "checkout": "2027-05-23",
+   "shoot": "2027 Riverside Rangefinder"
+  },
+  {
    "key": "indianapolis, in",
    "city": "Indianapolis",
    "state": "IN",
@@ -725,9 +741,9 @@
    "key": "manchester, ct",
    "city": "Manchester",
    "state": "CT",
-   "checkin": "2027-06-05",
-   "checkout": "2027-06-06",
-   "shoot": "2027 USA Archery Connecticut State Outdoor Championship"
+   "checkin": "2027-04-09",
+   "checkout": "2027-04-10",
+   "shoot": "2027 USA Archery Connecticut JOAD State Indoor Championship"
   },
   {
    "key": "manhattan, ks",
@@ -1309,9 +1325,9 @@
    "key": "yankton, sd",
    "city": "Yankton",
    "state": "SD",
-   "checkin": "2027-01-15",
-   "checkout": "2027-01-17",
-   "shoot": "Midwest Indoor Sectionals & National Series 2027 - NFAA Yankton Easton Archery Center"
+   "checkin": "2027-01-14",
+   "checkout": "2027-01-16",
+   "shoot": "2027 USA Archery South Dakota State and JOAD Indoor Championships"
   },
   {
    "key": "yukon, ok",
