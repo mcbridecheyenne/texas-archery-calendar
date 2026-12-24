@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -522,6 +522,14 @@
    "shoot": "Double G-2"
   },
   {
+   "key": "gillette, wy",
+   "city": "Gillette",
+   "state": "WY",
+   "checkin": "2027-01-22",
+   "checkout": "2027-01-24",
+   "shoot": "Northwest Indoor Sectionals & National Series 2027 - Pronghorn Archery Club"
+  },
+  {
    "key": "glendale, az",
    "city": "Glendale",
    "state": "AZ",
@@ -741,9 +749,9 @@
    "key": "manchester, ct",
    "city": "Manchester",
    "state": "CT",
-   "checkin": "2027-04-09",
-   "checkout": "2027-04-10",
-   "shoot": "2027 USA Archery Connecticut JOAD State Indoor Championship"
+   "checkin": "2027-02-26",
+   "checkout": "2027-02-28",
+   "shoot": "New England Indoor Sectionals & National Series 2027 - Hall's Arrow"
   },
   {
    "key": "manhattan, ks",
@@ -1152,14 +1160,6 @@
    "checkin": "2027-01-15",
    "checkout": "2027-01-17",
    "shoot": "Southwest Indoor Sectionals & National Series 2027 - Timber Mesa Outdoors (Show Low)"
-  },
-  {
-   "key": "soldotna, ak",
-   "city": "Soldotna",
-   "state": "AK",
-   "checkin": "2027-01-29",
-   "checkout": "2027-01-31",
-   "shoot": "Northwest Indoor Sectionals & National Series 2027 - Kenai Penisula Archers"
   },
   {
    "key": "springfield, mo",
