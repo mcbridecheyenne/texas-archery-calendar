@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -248,6 +248,14 @@
    "checkin": "2027-01-28",
    "checkout": "2027-01-31",
    "shoot": "2027 SCAA State Indoor Round Championship @Keowee Bowmen"
+  },
+  {
+   "key": "chattanooga, tn",
+   "city": "Chattanooga",
+   "state": "TN",
+   "checkin": "2027-06-23",
+   "checkout": "2027-06-26",
+   "shoot": "Mathews Pro/Am"
   },
   {
    "key": "chester, tx",
