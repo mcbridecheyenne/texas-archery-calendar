@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -618,6 +618,14 @@
    "shoot": "IBO Hudson River Trad Shoot"
   },
   {
+   "key": "hopkinton, ma",
+   "city": "Hopkinton",
+   "state": "MA",
+   "checkin": "2027-06-25",
+   "checkout": "2027-06-26",
+   "shoot": "2027 Spirit of Massachusetts Outdoor Classic"
+  },
+  {
    "key": "houston, tx",
    "city": "Houston",
    "state": "TX",
@@ -688,6 +696,14 @@
    "checkin": "2027-02-19",
    "checkout": "2027-02-21",
    "shoot": "Garrett Hull Memorial Scholarship Tournament"
+  },
+  {
+   "key": "kilgore, tx",
+   "city": "Kilgore",
+   "state": "TX",
+   "checkin": "2027-01-08",
+   "checkout": "2027-01-09",
+   "shoot": "East Texas Hardware - 1"
   },
   {
    "key": "killeen, tx",
