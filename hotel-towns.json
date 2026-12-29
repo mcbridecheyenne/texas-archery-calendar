@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -920,6 +920,14 @@
    "checkin": "2027-03-18",
    "checkout": "2027-03-21",
    "shoot": "2027 Arizona Cup Warm-Up"
+  },
+  {
+   "key": "norfolk, ne",
+   "city": "Norfolk",
+   "state": "NE",
+   "checkin": "2027-06-26",
+   "checkout": "2027-06-27",
+   "shoot": "2027 Nebraska State Marked Outdoor 3D"
   },
   {
    "key": "north charleston, sc",
