@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -482,6 +482,14 @@
    "shoot": "2027 Archer's Cup"
   },
   {
+   "key": "fresno, ca",
+   "city": "Fresno",
+   "state": "CA",
+   "checkin": "2027-02-25",
+   "checkout": "2027-02-27",
+   "shoot": "Southwest Indoor Sectionals & National Series 2027 - Break the Barriers, Inc"
+  },
+  {
    "key": "friant, ca",
    "city": "Friant",
    "state": "CA",
@@ -512,14 +520,6 @@
    "checkin": "2027-02-12",
    "checkout": "2027-02-14",
    "shoot": "2027 Indiana State and Open Indoor Championship"
-  },
-  {
-   "key": "galveston, in",
-   "city": "GALVESTON",
-   "state": "IN",
-   "checkin": "2027-01-29",
-   "checkout": "2027-01-31",
-   "shoot": "Great Lakes Indoor Sectionals & National Series 2027 - Galveston Archery Club"
   },
   {
    "key": "garland, tx",
@@ -586,20 +586,20 @@
    "shoot": "2027 USA Archery Delaware State Indoor Championship"
   },
   {
+   "key": "hastings, ne",
+   "city": "HASTINGS",
+   "state": "NE",
+   "checkin": "2027-02-20",
+   "checkout": "2027-02-21",
+   "shoot": "2027 Nebraska State Marked Indoor 3D"
+  },
+  {
    "key": "hattiesburg, ms",
    "city": "Hattiesburg",
    "state": "MS",
    "checkin": "2027-01-29",
    "checkout": "2027-01-30",
    "shoot": "2027 USA Archery Mississippi Indoor State and JOAD Championship"
-  },
-  {
-   "key": "helena, mt",
-   "city": "HELENA",
-   "state": "MT",
-   "checkin": "2027-01-29",
-   "checkout": "2027-01-31",
-   "shoot": "Northwest Indoor Sectionals & National Series 2027 - Lewis and Clark Archers"
   },
   {
    "key": "henderson, nv",
@@ -711,7 +711,7 @@
    "state": "TX",
    "checkin": "2027-01-08",
    "checkout": "2027-01-09",
-   "shoot": "East Texas Hardware - 1"
+   "shoot": "East Texas Hardware-1"
   },
   {
    "key": "killeen, tx",
@@ -720,6 +720,14 @@
    "checkin": "2027-01-21",
    "checkout": "2027-01-23",
    "shoot": "Nocked & Loaded-2"
+  },
+  {
+   "key": "kingstree, sc",
+   "city": "Kingstree",
+   "state": "SC",
+   "checkin": "2027-01-28",
+   "checkout": "2027-01-31",
+   "shoot": "2027 SCAA State Indoor Round Championship @The Other Place Archery Club"
   },
   {
    "key": "kirkland, wa",
@@ -776,6 +784,14 @@
    "checkin": "2027-01-08",
    "checkout": "2027-01-10",
    "shoot": "2027 Lunenie Star FITA"
+  },
+  {
+   "key": "madison heights, va",
+   "city": "MADISON HEIGHTS",
+   "state": "VA",
+   "checkin": "2027-01-01",
+   "checkout": "2027-01-03",
+   "shoot": "VFAA Indoor State Championship"
   },
   {
    "key": "manchester, ct",
@@ -882,20 +898,20 @@
    "shoot": "Northwest Indoor Sectionals & National Series 2027 - Silver Arrow Bowmen"
   },
   {
-   "key": "muskegon, mi",
-   "city": "Muskegon",
-   "state": "MI",
-   "checkin": "2027-01-29",
-   "checkout": "2027-01-31",
-   "shoot": "Great Lakes Indoor Sectionals & National Series 2027 - Muskegon Bowmen"
-  },
-  {
    "key": "new iberia, la",
    "city": "New Iberia",
    "state": "LA",
    "checkin": "2027-01-15",
    "checkout": "2027-01-17",
    "shoot": "Southern Indoor Sectionals & National Series 2027 - Bayou Bowmen"
+  },
+  {
+   "key": "newark, ca",
+   "city": "NEWARK",
+   "state": "CA",
+   "checkin": "2027-02-20",
+   "checkout": "2027-02-28",
+   "shoot": "Southwest Indoor Sectionals & National Series 2027 - Archery Only"
   },
   {
    "key": "newark, de",
@@ -1082,6 +1098,14 @@
    "shoot": "2027 USA Archery Alabama State and JOAD Indoor Championship"
   },
   {
+   "key": "raleigh, nc",
+   "city": "Raleigh",
+   "state": "NC",
+   "checkin": "2027-02-19",
+   "checkout": "2027-02-21",
+   "shoot": "Southeast Indoor Sectionals & National Series 2027 - First Flight Archery"
+  },
+  {
    "key": "randleman, nc",
    "city": "Randleman",
    "state": "NC",
@@ -1170,6 +1194,14 @@
    "shoot": "1 Mission Outdoors"
   },
   {
+   "key": "salinas, ca",
+   "city": "Salinas",
+   "state": "CA",
+   "checkin": "2027-01-09",
+   "checkout": "2027-01-10",
+   "shoot": "Southwest Indoor Sectionals & National Series 2027 - Jim Cox Adventures"
+  },
+  {
    "key": "salt lake city, ut",
    "city": "Salt Lake City",
    "state": "UT",
@@ -1202,6 +1234,14 @@
    "shoot": "Southwest Indoor Sectionals & National Series 2027 - Timber Mesa Outdoors (Show Low)"
   },
   {
+   "key": "south attleboro, ma",
+   "city": "South Attleboro",
+   "state": "MA",
+   "checkin": "2027-02-25",
+   "checkout": "2027-02-28",
+   "shoot": "New England Indoor Sectionals & National Series 2027 - X-Spot Archery"
+  },
+  {
    "key": "springfield, mo",
    "city": "Springfield",
    "state": "MO",
@@ -1232,6 +1272,14 @@
    "checkin": "2027-01-29",
    "checkout": "2027-01-31",
    "shoot": "Southeast Indoor Sectionals & National Series 2027 - Adventures Archery"
+  },
+  {
+   "key": "temecula, ca",
+   "city": "Temecula",
+   "state": "CA",
+   "checkin": "2027-01-23",
+   "checkout": "2027-01-24",
+   "shoot": "Southwest Indoor Sectionals & National Series 2027 - Willow Creek Archery"
   },
   {
    "key": "the woodlands, tx",
@@ -1306,14 +1354,6 @@
    "shoot": "Buck Branch Archery Club"
   },
   {
-   "key": "wasilla, ak",
-   "city": "Wasilla",
-   "state": "AK",
-   "checkin": "2027-01-29",
-   "checkout": "2027-01-30",
-   "shoot": "Northwest Indoor Sectionals & National Series 2027 - Screaming Eagle Archery of Alaska (Wasilla)"
-  },
-  {
    "key": "weatherford, tx",
    "city": "Weatherford",
    "state": "TX",
@@ -1354,12 +1394,28 @@
    "shoot": "2027 ITAA JOAD Indoor Championship - 18M Round NORTH"
   },
   {
+   "key": "winchester, va",
+   "city": "Winchester",
+   "state": "VA",
+   "checkin": "2027-02-19",
+   "checkout": "2027-02-21",
+   "shoot": "Mid-Atlantic Indoor Sectionals & National Series 2027 - GT Archery"
+  },
+  {
    "key": "wingate, in",
    "city": "Wingate",
    "state": "IN",
    "checkin": "2027-05-07",
    "checkout": "2027-05-08",
    "shoot": "2027 USA Archery Indiana State 3D Championship"
+  },
+  {
+   "key": "worcester, ma",
+   "city": "Worcester",
+   "state": "MA",
+   "checkin": "2027-02-25",
+   "checkout": "2027-02-28",
+   "shoot": "New England Indoor Sectionals & National Series 2027 - Quest Archery"
   },
   {
    "key": "yankton, sd",
