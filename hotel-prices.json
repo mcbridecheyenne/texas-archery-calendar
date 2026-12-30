@@ -1,39 +1,39 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "note": "Nightly hotel prices (USD, 2 adults, before taxes) found in a hotel search for each shoot town for the nights of its next shoot (check-in the night before). low = cheapest, high = 90th percentile, typical = average of the hotels up to high. Refreshed daily by a Claude routine.",
  "cities": {
   "1000 west austin blvd, mo": {
    "low": 63,
    "typical": 85,
    "high": 115,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "hotels": 4,
    "checkin": "2027-01-08",
    "checkout": "2027-01-09"
   },
   "aberdeen, nc": {
-   "low": 60,
+   "low": 63,
    "typical": 125,
-   "high": 192,
-   "checked": "2026-12-29",
+   "high": 188,
+   "checked": "2026-12-30",
    "hotels": 10,
    "checkin": "2027-05-14",
    "checkout": "2027-05-15"
   },
   "albuquerque, nm": {
-   "low": 33,
-   "typical": 105,
-   "high": 180,
-   "checked": "2026-12-29",
+   "low": 34,
+   "typical": 95,
+   "high": 135,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-22",
    "checkout": "2027-01-23"
   },
   "allen, tx": {
-   "low": 68,
+   "low": 66,
    "typical": 90,
-   "high": 120,
-   "checked": "2026-12-29",
+   "high": 122,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-06",
    "checkout": "2027-01-09"
@@ -41,62 +41,62 @@
   "alvarado, tx": {
    "low": 72,
    "typical": 105,
-   "high": 131,
-   "checked": "2026-12-29",
+   "high": 141,
+   "checked": "2026-12-30",
    "hotels": 9,
    "checkin": "2027-02-26",
    "checkout": "2027-02-28"
   },
   "amarillo, tx": {
-   "low": 77,
+   "low": 78,
    "typical": 100,
-   "high": 121,
-   "checked": "2026-12-29",
+   "high": 116,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-02-04",
    "checkout": "2027-02-07"
   },
   "anchorage, ak": {
    "low": 83,
-   "typical": 150,
-   "high": 199,
-   "checked": "2026-12-29",
+   "typical": 130,
+   "high": 167,
+   "checked": "2026-12-30",
    "hotels": 9,
    "checkin": "2027-01-07",
    "checkout": "2027-01-09"
   },
   "andover, mn": {
-   "low": 79,
+   "low": 78,
    "typical": 105,
    "high": 122,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-14",
    "checkout": "2027-01-17"
   },
   "ashland, ma": {
    "low": 70,
-   "typical": 120,
-   "high": 156,
-   "checked": "2026-12-29",
+   "typical": 125,
+   "high": 170,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-04-02",
    "checkout": "2027-04-04"
   },
   "audubon, pa": {
-   "low": 93,
-   "typical": 105,
-   "high": 124,
-   "checked": "2026-12-29",
+   "low": 87,
+   "typical": 100,
+   "high": 121,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-01",
    "checkout": "2027-01-03"
   },
   "bedias, tx": {
-   "low": 61,
+   "low": 60,
    "typical": 85,
-   "high": 115,
-   "checked": "2026-12-29",
+   "high": 113,
+   "checked": "2026-12-30",
    "hotels": 5,
    "checkin": "2027-04-16",
    "checkout": "2027-04-18"
@@ -111,28 +111,28 @@
    "checkout": "2027-01-31"
   },
   "bend, or": {
-   "low": 92,
-   "typical": 125,
-   "high": 161,
-   "checked": "2026-12-29",
+   "low": 110,
+   "typical": 130,
+   "high": 158,
+   "checked": "2026-12-30",
    "hotels": 10,
    "checkin": "2027-02-12",
    "checkout": "2027-02-13"
   },
   "bentonville, ar": {
-   "low": 86,
+   "low": 90,
    "typical": 105,
-   "high": 134,
-   "checked": "2026-12-29",
+   "high": 131,
+   "checked": "2026-12-30",
    "hotels": 9,
    "checkin": "2027-06-10",
    "checkout": "2027-06-13"
   },
   "bismarck, nd": {
-   "low": 67,
+   "low": 70,
    "typical": 105,
-   "high": 140,
-   "checked": "2026-12-29",
+   "high": 145,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-15",
    "checkout": "2027-01-16"
@@ -147,10 +147,10 @@
    "checkout": "2027-01-09"
   },
   "borger, tx": {
-   "low": 54,
-   "typical": 85,
-   "high": 113,
-   "checked": "2026-12-29",
+   "low": 56,
+   "typical": 90,
+   "high": 115,
+   "checked": "2026-12-30",
    "hotels": 7,
    "checkin": "2027-01-08",
    "checkout": "2027-01-10"
@@ -183,10 +183,10 @@
    "checkout": "2027-04-18"
   },
   "bryan, tx": {
-   "low": 69,
+   "low": 67,
    "typical": 100,
    "high": 145,
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "hotels": 9,
    "checkin": "2027-01-15",
    "checkout": "2027-01-17"
@@ -354,11 +354,11 @@
    "checkout": "2027-01-17"
   },
   "des moines, ia": {
-   "low": 78,
-   "typical": 90,
-   "high": 106,
-   "checked": "2026-12-27",
-   "hotels": 10,
+   "low": 80,
+   "typical": 95,
+   "high": 128,
+   "checked": "2026-12-30",
+   "hotels": 9,
    "checkin": "2027-01-28",
    "checkout": "2027-01-31"
   },
@@ -390,10 +390,10 @@
    "checkout": "2027-02-07"
   },
   "dunbarton, nh": {
-   "low": 90,
+   "low": 89,
    "typical": 120,
    "high": 180,
-   "checked": "2026-12-27",
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-02-05",
    "checkout": "2027-02-07"
@@ -426,10 +426,10 @@
    "checkout": "2027-01-02"
   },
   "endicott, ny": {
-   "low": 82,
+   "low": 81,
    "typical": 110,
-   "high": 161,
-   "checked": "2026-12-26",
+   "high": 159,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-03-13",
    "checkout": "2027-03-14"
@@ -464,8 +464,8 @@
   "fiskdale, ma": {
    "low": 78,
    "typical": 125,
-   "high": 201,
-   "checked": "2026-12-26",
+   "high": 198,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-02-18",
    "checkout": "2027-02-20"
@@ -498,10 +498,10 @@
    "checkout": "2027-03-20"
   },
   "fort worth, tx": {
-   "low": 72,
-   "typical": 90,
-   "high": 112,
-   "checked": "2026-12-26",
+   "low": 69,
+   "typical": 95,
+   "high": 110,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-29",
    "checkout": "2027-01-31"
@@ -514,6 +514,15 @@
    "hotels": 12,
    "checkin": "2027-03-12",
    "checkout": "2027-03-14"
+  },
+  "fresno, ca": {
+   "low": 77,
+   "typical": 115,
+   "high": 161,
+   "checked": "2026-12-30",
+   "hotels": 12,
+   "checkin": "2027-02-25",
+   "checkout": "2027-02-27"
   },
   "friant, ca": {
    "low": 68,
@@ -534,11 +543,11 @@
    "checkout": "2027-01-24"
   },
   "front royal, va": {
-   "low": 56,
-   "typical": 95,
-   "high": 148,
-   "checked": "2026-12-28",
-   "hotels": 9,
+   "low": 54,
+   "typical": 100,
+   "high": 181,
+   "checked": "2026-12-30",
+   "hotels": 12,
    "checkin": "2027-01-07",
    "checkout": "2027-01-10"
   },
@@ -551,15 +560,6 @@
    "checkin": "2027-02-12",
    "checkout": "2027-02-14"
   },
-  "galveston, in": {
-   "low": 69,
-   "typical": 110,
-   "high": 147,
-   "checked": "2026-12-29",
-   "hotels": 10,
-   "checkin": "2027-01-29",
-   "checkout": "2027-01-31"
-  },
   "garland, tx": {
    "low": 70,
    "typical": 90,
@@ -571,10 +571,10 @@
   },
   "georgetown, tx": {
    "low": 59,
-   "typical": 105,
-   "high": 143,
-   "checked": "2026-12-28",
-   "hotels": 9,
+   "typical": 95,
+   "high": 136,
+   "checked": "2026-12-30",
+   "hotels": 12,
    "checkin": "2027-01-07",
    "checkout": "2027-01-10"
   },
@@ -606,19 +606,19 @@
    "checkout": "2027-05-16"
   },
   "grapevine, tx": {
-   "low": 63,
-   "typical": 110,
-   "high": 138,
-   "checked": "2026-12-28",
+   "low": 86,
+   "typical": 105,
+   "high": 146,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-01",
    "checkout": "2027-01-03"
   },
   "greenwood, in": {
-   "low": 60,
+   "low": 67,
    "typical": 125,
-   "high": 192,
-   "checked": "2026-12-28",
+   "high": 186,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-22",
    "checkout": "2027-01-23"
@@ -632,6 +632,15 @@
    "checkin": "2027-01-14",
    "checkout": "2027-01-17"
   },
+  "hastings, ne": {
+   "low": 57,
+   "typical": 90,
+   "high": 136,
+   "checked": "2026-12-30",
+   "hotels": 11,
+   "checkin": "2027-02-20",
+   "checkout": "2027-02-21"
+  },
   "hattiesburg, ms": {
    "low": 70,
    "typical": 100,
@@ -641,20 +650,11 @@
    "checkin": "2027-01-29",
    "checkout": "2027-01-30"
   },
-  "helena, mt": {
-   "low": 83,
-   "typical": 145,
-   "high": 201,
-   "checked": "2026-12-28",
-   "hotels": 9,
-   "checkin": "2027-01-29",
-   "checkout": "2027-01-31"
-  },
   "henderson, nv": {
-   "low": 76,
-   "typical": 145,
-   "high": 205,
-   "checked": "2026-12-28",
+   "low": 114,
+   "typical": 165,
+   "high": 223,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-16",
    "checkout": "2027-01-17"
@@ -679,18 +679,18 @@
   },
   "hopkinton, ma": {
    "low": 90,
-   "typical": 145,
+   "typical": 150,
    "high": 240,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-06-25",
    "checkout": "2027-06-26"
   },
   "houston, tx": {
-   "low": 85,
+   "low": 88,
    "typical": 130,
-   "high": 191,
-   "checked": "2026-12-28",
+   "high": 196,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-29",
    "checkout": "2027-01-31"
@@ -714,20 +714,20 @@
    "checkout": "2027-01-10"
   },
   "jacksonville, fl": {
-   "low": 56,
-   "typical": 105,
-   "high": 164,
-   "checked": "2026-12-28",
-   "hotels": 12,
+   "low": 69,
+   "typical": 130,
+   "high": 244,
+   "checked": "2026-12-30",
+   "hotels": 9,
    "checkin": "2027-05-20",
    "checkout": "2027-05-23"
   },
   "jefferson city, tn": {
-   "low": 56,
-   "typical": 90,
-   "high": 124,
-   "checked": "2026-12-28",
-   "hotels": 12,
+   "low": 59,
+   "typical": 85,
+   "high": 122,
+   "checked": "2026-12-30",
+   "hotels": 11,
    "checkin": "2027-02-12",
    "checkout": "2027-02-13"
   },
@@ -741,28 +741,28 @@
    "checkout": "2027-06-06"
   },
   "kaufman, tx": {
-   "low": 74,
-   "typical": 115,
-   "high": 159,
-   "checked": "2026-12-28",
+   "low": 76,
+   "typical": 105,
+   "high": 147,
+   "checked": "2026-12-30",
    "hotels": 9,
    "checkin": "2027-03-02",
    "checkout": "2027-03-06"
   },
   "kemp, tx": {
    "low": 62,
-   "typical": 150,
+   "typical": 125,
    "high": 408,
-   "checked": "2026-12-28",
-   "hotels": 9,
+   "checked": "2026-12-30",
+   "hotels": 8,
    "checkin": "2027-01-06",
    "checkout": "2027-01-09"
   },
   "kennedale, tx": {
-   "low": 66,
-   "typical": 95,
-   "high": 135,
-   "checked": "2026-12-28",
+   "low": 71,
+   "typical": 105,
+   "high": 140,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-02-19",
    "checkout": "2027-02-21"
@@ -777,28 +777,28 @@
    "checkout": "2027-01-09"
   },
   "killeen, tx": {
-   "low": 61,
+   "low": 59,
    "typical": 85,
-   "high": 111,
-   "checked": "2026-12-28",
+   "high": 112,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-21",
    "checkout": "2027-01-23"
   },
   "kirkland, wa": {
-   "low": 85,
+   "low": 78,
    "typical": 135,
-   "high": 220,
-   "checked": "2026-12-28",
+   "high": 225,
+   "checked": "2026-12-30",
    "hotels": 11,
    "checkin": "2027-02-05",
    "checkout": "2027-02-07"
   },
   "lancaster, pa": {
-   "low": 81,
-   "typical": 115,
+   "low": 71,
+   "typical": 110,
    "high": 204,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-08",
    "checkout": "2027-01-10"
@@ -813,28 +813,28 @@
    "checkout": "2027-01-24"
   },
   "las vegas, nv": {
-   "low": 77,
-   "typical": 115,
-   "high": 154,
-   "checked": "2026-12-28",
-   "hotels": 9,
+   "low": 53,
+   "typical": 95,
+   "high": 127,
+   "checked": "2026-12-30",
+   "hotels": 12,
    "checkin": "2027-01-15",
    "checkout": "2027-01-23"
   },
   "liberty hill, tx": {
-   "low": 103,
-   "typical": 150,
-   "high": 274,
-   "checked": "2026-12-28",
-   "hotels": 9,
+   "low": 94,
+   "typical": 140,
+   "high": 227,
+   "checked": "2026-12-30",
+   "hotels": 6,
    "checkin": "2027-02-05",
    "checkout": "2027-02-07"
   },
   "london, ky": {
-   "low": 63,
+   "low": 64,
    "typical": 105,
    "high": 165,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-06-02",
    "checkout": "2027-06-05"
@@ -848,29 +848,38 @@
    "checkin": "2027-01-08",
    "checkout": "2027-01-10"
   },
+  "madison heights, va": {
+   "low": 85,
+   "typical": 100,
+   "high": 125,
+   "checked": "2026-12-30",
+   "hotels": 9,
+   "checkin": "2027-01-01",
+   "checkout": "2027-01-03"
+  },
   "manchester, ct": {
-   "low": 109,
+   "low": 107,
    "typical": 145,
    "high": 165,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "hotels": 9,
    "checkin": "2027-02-26",
    "checkout": "2027-02-28"
   },
   "manhattan, ks": {
-   "low": 82,
+   "low": 84,
    "typical": 135,
-   "high": 250,
-   "checked": "2026-12-28",
+   "high": 242,
+   "checked": "2026-12-30",
    "hotels": 9,
    "checkin": "2027-01-22",
    "checkout": "2027-01-24"
   },
   "manheim, pa": {
    "low": 71,
-   "typical": 115,
-   "high": 188,
-   "checked": "2026-12-28",
+   "typical": 120,
+   "high": 186,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-20",
    "checkout": "2027-01-24"
@@ -885,10 +894,10 @@
    "checkout": "2027-02-28"
   },
   "mcclellan, ca": {
-   "low": 70,
-   "typical": 95,
+   "low": 67,
+   "typical": 90,
    "high": 120,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-07",
    "checkout": "2027-01-08"
@@ -896,18 +905,18 @@
   "mccomb, oh": {
    "low": 68,
    "typical": 105,
-   "high": 136,
-   "checked": "2026-12-28",
+   "high": 140,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-29",
    "checkout": "2027-01-31"
   },
   "mcgregor, tx": {
-   "low": 65,
+   "low": 63,
    "typical": 85,
-   "high": 103,
-   "checked": "2026-12-28",
-   "hotels": 9,
+   "high": 99,
+   "checked": "2026-12-30",
+   "hotels": 8,
    "checkin": "2027-02-05",
    "checkout": "2027-02-07"
   },
@@ -922,28 +931,28 @@
   },
   "mesa, az": {
    "low": 63,
-   "typical": 100,
-   "high": 138,
-   "checked": "2026-12-28",
-   "hotels": 9,
+   "typical": 110,
+   "high": 167,
+   "checked": "2026-12-30",
+   "hotels": 12,
    "checkin": "2027-01-12",
    "checkout": "2027-01-14"
   },
   "monmouth junction, nj": {
-   "low": 88,
-   "typical": 105,
-   "high": 136,
-   "checked": "2026-12-28",
+   "low": 85,
+   "typical": 100,
+   "high": 126,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-29",
    "checkout": "2027-01-31"
   },
   "monroe, wa": {
-   "low": 73,
-   "typical": 100,
-   "high": 128,
-   "checked": "2026-12-28",
-   "hotels": 11,
+   "low": 52,
+   "typical": 95,
+   "high": 130,
+   "checked": "2026-12-30",
+   "hotels": 12,
    "checkin": "2027-02-18",
    "checkout": "2027-02-19"
   },
@@ -957,31 +966,31 @@
    "checkout": "2027-02-13"
   },
   "mount vernon, wa": {
-   "low": 69,
+   "low": 67,
    "typical": 100,
-   "high": 131,
-   "checked": "2026-12-28",
-   "hotels": 10,
+   "high": 130,
+   "checked": "2026-12-30",
+   "hotels": 9,
    "checkin": "2027-01-28",
-   "checkout": "2027-01-31"
-  },
-  "muskegon, mi": {
-   "low": 80,
-   "typical": 110,
-   "high": 142,
-   "checked": "2026-12-28",
-   "hotels": 12,
-   "checkin": "2027-01-29",
    "checkout": "2027-01-31"
   },
   "new iberia, la": {
    "low": 41,
    "typical": 75,
-   "high": 101,
-   "checked": "2026-12-28",
+   "high": 102,
+   "checked": "2026-12-30",
    "hotels": 8,
    "checkin": "2027-01-15",
    "checkout": "2027-01-17"
+  },
+  "newark, ca": {
+   "low": 82,
+   "typical": 135,
+   "high": 175,
+   "checked": "2026-12-30",
+   "hotels": 12,
+   "checkin": "2027-02-20",
+   "checkout": "2027-02-28"
   },
   "newark, de": {
    "low": 90,
@@ -993,22 +1002,31 @@
    "checkout": "2027-02-20"
   },
   "newberry, fl": {
-   "low": 60,
-   "typical": 100,
-   "high": 147,
-   "checked": "2026-12-28",
+   "low": 57,
+   "typical": 90,
+   "high": 133,
+   "checked": "2026-12-30",
    "hotels": 8,
    "checkin": "2027-01-01",
    "checkout": "2027-01-03"
   },
   "noblesville, in": {
-   "low": 57,
+   "low": 59,
    "typical": 135,
    "high": 185,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "hotels": 9,
    "checkin": "2027-03-18",
    "checkout": "2027-03-21"
+  },
+  "norfolk, ne": {
+   "low": 59,
+   "typical": 165,
+   "high": 271,
+   "checked": "2026-12-30",
+   "hotels": 7,
+   "checkin": "2027-06-26",
+   "checkout": "2027-06-27"
   },
   "north charleston, sc": {
    "low": 83,
@@ -1020,29 +1038,29 @@
    "checkout": "2027-01-31"
   },
   "north fort myers, fl": {
-   "low": 61,
-   "typical": 110,
-   "high": 152,
-   "checked": "2026-12-28",
-   "hotels": 9,
+   "low": 48,
+   "typical": 105,
+   "high": 158,
+   "checked": "2026-12-30",
+   "hotels": 12,
    "checkin": "2027-01-28",
    "checkout": "2027-01-31"
   },
   "north yarmouth, me": {
-   "low": 73,
-   "typical": 110,
-   "high": 135,
-   "checked": "2026-12-28",
+   "low": 74,
+   "typical": 105,
+   "high": 130,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-02-26",
    "checkout": "2027-02-28"
   },
   "oklahoma city, ok": {
-   "low": 68,
+   "low": 81,
    "typical": 100,
-   "high": 139,
-   "checked": "2026-12-28",
-   "hotels": 9,
+   "high": 141,
+   "checked": "2026-12-30",
+   "hotels": 12,
    "checkin": "2027-01-29",
    "checkout": "2027-01-31"
   },
@@ -1056,28 +1074,28 @@
    "checkout": "2027-01-09"
   },
   "orlando, fl": {
-   "low": 57,
-   "typical": 105,
-   "high": 148,
-   "checked": "2026-12-28",
-   "hotels": 12,
+   "low": 88,
+   "typical": 110,
+   "high": 144,
+   "checked": "2026-12-30",
+   "hotels": 9,
    "checkin": "2027-01-22",
    "checkout": "2027-01-24"
   },
   "owenton, ky": {
-   "low": 59,
+   "low": 60,
    "typical": 85,
    "high": 103,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "hotels": 9,
    "checkin": "2027-01-15",
    "checkout": "2027-01-17"
   },
   "ozone park, ny": {
-   "low": 95,
-   "typical": 135,
-   "high": 169,
-   "checked": "2026-12-28",
+   "low": 93,
+   "typical": 140,
+   "high": 178,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-02-26",
    "checkout": "2027-02-28"
@@ -1092,28 +1110,28 @@
    "checkout": "2027-05-16"
   },
   "pampa, tx": {
-   "low": 110,
+   "low": 113,
    "typical": 145,
-   "high": 177,
-   "checked": "2026-12-28",
+   "high": 176,
+   "checked": "2026-12-30",
    "hotels": 5,
    "checkin": "2027-01-22",
    "checkout": "2027-01-24"
   },
   "paramus, nj": {
-   "low": 95,
-   "typical": 120,
-   "high": 174,
-   "checked": "2026-12-28",
+   "low": 96,
+   "typical": 125,
+   "high": 172,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-08",
    "checkout": "2027-01-09"
   },
   "paris, tx": {
-   "low": 67,
+   "low": 66,
    "typical": 115,
    "high": 185,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "hotels": 10,
    "checkin": "2027-04-02",
    "checkout": "2027-04-04"
@@ -1128,28 +1146,28 @@
    "checkout": "2027-04-18"
   },
   "penn laird, va": {
-   "low": 88,
-   "typical": 130,
+   "low": 65,
+   "typical": 120,
    "high": 202,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "hotels": 9,
    "checkin": "2027-03-04",
    "checkout": "2027-03-06"
   },
   "pensacola, fl": {
    "low": 92,
-   "typical": 120,
-   "high": 152,
-   "checked": "2026-12-28",
+   "typical": 115,
+   "high": 132,
+   "checked": "2026-12-30",
    "hotels": 9,
    "checkin": "2027-04-23",
    "checkout": "2027-04-25"
   },
   "perry hall, md": {
-   "low": 66,
+   "low": 68,
    "typical": 105,
-   "high": 124,
-   "checked": "2026-12-28",
+   "high": 123,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-07",
    "checkout": "2027-01-10"
@@ -1164,28 +1182,37 @@
    "checkout": "2027-01-31"
   },
   "plainview, tx": {
-   "low": 80,
+   "low": 74,
    "typical": 120,
-   "high": 168,
-   "checked": "2026-12-28",
+   "high": 161,
+   "checked": "2026-12-30",
    "hotels": 5,
    "checkin": "2027-02-19",
    "checkout": "2027-02-21"
   },
   "prattville, al": {
-   "low": 100,
+   "low": 78,
    "typical": 120,
-   "high": 143,
-   "checked": "2026-12-28",
+   "high": 149,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-02-19",
    "checkout": "2027-02-20"
+  },
+  "raleigh, nc": {
+   "low": 76,
+   "typical": 125,
+   "high": 202,
+   "checked": "2026-12-30",
+   "hotels": 11,
+   "checkin": "2027-02-19",
+   "checkout": "2027-02-21"
   },
   "randleman, nc": {
    "low": 60,
    "typical": 115,
    "high": 232,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "hotels": 11,
    "checkin": "2027-01-28",
    "checkout": "2027-01-30"
@@ -1200,28 +1227,28 @@
    "checkout": "2027-01-17"
   },
   "redondo beach, ca": {
-   "low": 103,
-   "typical": 160,
-   "high": 246,
-   "checked": "2026-12-28",
+   "low": 102,
+   "typical": 165,
+   "high": 260,
+   "checked": "2026-12-30",
    "hotels": 9,
    "checkin": "2027-01-22",
    "checkout": "2027-01-25"
   },
   "reno, nv": {
-   "low": 41,
-   "typical": 110,
-   "high": 157,
-   "checked": "2026-12-28",
+   "low": 66,
+   "typical": 120,
+   "high": 159,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-03-06",
    "checkout": "2027-03-07"
   },
   "roanoke, tx": {
-   "low": 76,
+   "low": 74,
    "typical": 100,
-   "high": 150,
-   "checked": "2026-12-28",
+   "high": 132,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-15",
    "checkout": "2027-01-17"
@@ -1237,36 +1264,36 @@
   },
   "rockford, mn": {
    "low": 71,
-   "typical": 135,
-   "high": 327,
-   "checked": "2026-12-28",
+   "typical": 130,
+   "high": 262,
+   "checked": "2026-12-30",
    "hotels": 11,
    "checkin": "2027-02-18",
    "checkout": "2027-02-20"
   },
   "rockvale, tn": {
    "low": 57,
-   "typical": 90,
-   "high": 122,
-   "checked": "2026-12-28",
+   "typical": 85,
+   "high": 131,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-28",
    "checkout": "2027-01-31"
   },
   "ropesville, tx": {
-   "low": 57,
-   "typical": 90,
-   "high": 115,
-   "checked": "2026-12-28",
+   "low": 68,
+   "typical": 95,
+   "high": 122,
+   "checked": "2026-12-30",
    "hotels": 9,
    "checkin": "2027-01-28",
    "checkout": "2027-01-31"
   },
   "sacramento, ca": {
-   "low": 62,
-   "typical": 110,
-   "high": 175,
-   "checked": "2026-12-28",
+   "low": 83,
+   "typical": 120,
+   "high": 178,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-07",
    "checkout": "2027-01-08"
@@ -1275,61 +1302,79 @@
    "low": 75,
    "typical": 155,
    "high": 219,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "hotels": 6,
    "checkin": "2027-05-21",
    "checkout": "2027-05-23"
   },
+  "salinas, ca": {
+   "low": 76,
+   "typical": 95,
+   "high": 114,
+   "checked": "2026-12-30",
+   "hotels": 12,
+   "checkin": "2027-01-09",
+   "checkout": "2027-01-10"
+  },
   "salt lake city, ut": {
-   "low": 87,
-   "typical": 110,
-   "high": 144,
-   "checked": "2026-12-28",
+   "low": 75,
+   "typical": 100,
+   "high": 134,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-22",
    "checkout": "2027-01-23"
   },
   "san antonio, tx": {
-   "low": 74,
-   "typical": 140,
-   "high": 306,
-   "checked": "2026-12-28",
-   "hotels": 9,
+   "low": 76,
+   "typical": 125,
+   "high": 179,
+   "checked": "2026-12-30",
+   "hotels": 12,
    "checkin": "2027-01-28",
    "checkout": "2027-01-31"
   },
   "sharpsville, pa": {
-   "low": 51,
+   "low": 53,
    "typical": 135,
    "high": 349,
-   "checked": "2026-12-28",
+   "checked": "2026-12-30",
    "hotels": 11,
    "checkin": "2027-03-05",
    "checkout": "2027-03-06"
   },
   "show low, az": {
-   "low": 66,
-   "typical": 115,
-   "high": 198,
-   "checked": "2026-12-28",
-   "hotels": 12,
+   "low": 70,
+   "typical": 125,
+   "high": 210,
+   "checked": "2026-12-30",
+   "hotels": 9,
    "checkin": "2027-01-15",
    "checkout": "2027-01-17"
   },
+  "south attleboro, ma": {
+   "low": 78,
+   "typical": 100,
+   "high": 129,
+   "checked": "2026-12-30",
+   "hotels": 12,
+   "checkin": "2027-02-25",
+   "checkout": "2027-02-28"
+  },
   "springfield, mo": {
-   "low": 66,
-   "typical": 105,
-   "high": 132,
-   "checked": "2026-12-28",
+   "low": 64,
+   "typical": 95,
+   "high": 110,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-09",
    "checkout": "2027-01-10"
   },
   "st. louis, mo": {
-   "low": 84,
-   "typical": 105,
-   "high": 136,
-   "checked": "2026-12-28",
+   "low": 100,
+   "typical": 120,
+   "high": 141,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-15",
    "checkout": "2027-01-17"
@@ -1337,35 +1382,44 @@
   "statesboro, ga": {
    "low": 65,
    "typical": 110,
-   "high": 223,
-   "checked": "2026-12-28",
+   "high": 211,
+   "checked": "2026-12-30",
    "hotels": 5,
    "checkin": "2027-02-26",
    "checkout": "2027-02-27"
   },
   "tampa, fl": {
-   "low": 106,
-   "typical": 165,
-   "high": 269,
-   "checked": "2026-12-28",
-   "hotels": 9,
+   "low": 114,
+   "typical": 205,
+   "high": 439,
+   "checked": "2026-12-30",
+   "hotels": 12,
    "checkin": "2027-01-29",
    "checkout": "2027-01-31"
   },
+  "temecula, ca": {
+   "low": 132,
+   "typical": 160,
+   "high": 199,
+   "checked": "2026-12-30",
+   "hotels": 12,
+   "checkin": "2027-01-23",
+   "checkout": "2027-01-24"
+  },
   "the woodlands, tx": {
-   "low": 80,
+   "low": 79,
    "typical": 125,
-   "high": 223,
-   "checked": "2026-12-28",
+   "high": 213,
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-21",
    "checkout": "2027-01-24"
   },
   "thomaston, ct": {
-   "low": 83,
-   "typical": 130,
+   "low": 85,
+   "typical": 125,
    "high": 173,
-   "checked": "2026-12-27",
+   "checked": "2026-12-30",
    "hotels": 12,
    "checkin": "2027-01-08",
    "checkout": "2027-01-10"
@@ -1433,15 +1487,6 @@
    "checkin": "2027-01-29",
    "checkout": "2027-01-31"
   },
-  "wasilla, ak": {
-   "low": 101,
-   "typical": 140,
-   "high": 173,
-   "checked": "2026-12-29",
-   "hotels": 9,
-   "checkin": "2027-01-29",
-   "checkout": "2027-01-30"
-  },
   "weatherford, tx": {
    "low": 66,
    "typical": 105,
@@ -1487,6 +1532,15 @@
    "checkin": "2027-02-11",
    "checkout": "2027-02-12"
   },
+  "winchester, va": {
+   "low": 59,
+   "typical": 95,
+   "high": 132,
+   "checked": "2026-12-30",
+   "hotels": 12,
+   "checkin": "2027-02-19",
+   "checkout": "2027-02-21"
+  },
   "wingate, in": {
    "low": 66,
    "typical": 130,
@@ -1495,6 +1549,15 @@
    "hotels": 9,
    "checkin": "2027-05-07",
    "checkout": "2027-05-08"
+  },
+  "worcester, ma": {
+   "low": 83,
+   "typical": 105,
+   "high": 138,
+   "checked": "2026-12-30",
+   "hotels": 12,
+   "checkin": "2027-02-25",
+   "checkout": "2027-02-28"
   },
   "yankton, sd": {
    "low": 68,
