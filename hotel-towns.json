@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -397,7 +397,7 @@
    "key": "el dorado, ar",
    "city": "El Dorado",
    "state": "AR",
-   "checkin": "2026-12-31",
+   "checkin": "2027-01-01",
    "checkout": "2027-01-02",
    "shoot": "2027 USA Archery Arkansas State Indoor Championship"
   },
