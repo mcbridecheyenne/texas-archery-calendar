@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "towns": [
   {
    "key": "1000 west austin blvd, mo",
@@ -77,7 +77,7 @@
    "key": "audubon, pa",
    "city": "Audubon",
    "state": "PA",
-   "checkin": "2027-01-01",
+   "checkin": "2027-01-02",
    "checkout": "2027-01-03",
    "shoot": "Lower Providence Ice Bound Challenge 600"
   },
@@ -397,8 +397,8 @@
    "key": "el dorado, ar",
    "city": "El Dorado",
    "state": "AR",
-   "checkin": "2027-01-01",
-   "checkout": "2027-01-02",
+   "checkin": "2027-01-02",
+   "checkout": "2027-01-03",
    "shoot": "2027 USA Archery Arkansas State Indoor Championship"
   },
   {
@@ -565,7 +565,7 @@
    "key": "grapevine, tx",
    "city": "Grapevine",
    "state": "TX",
-   "checkin": "2027-01-01",
+   "checkin": "2027-01-02",
    "checkout": "2027-01-03",
    "shoot": "Bass Pro Shops-Grapevine-1"
   },
@@ -789,7 +789,7 @@
    "key": "madison heights, va",
    "city": "MADISON HEIGHTS",
    "state": "VA",
-   "checkin": "2027-01-01",
+   "checkin": "2027-01-02",
    "checkout": "2027-01-03",
    "shoot": "VFAA Indoor State Championship"
   },
@@ -925,7 +925,7 @@
    "key": "newberry, fl",
    "city": "Newberry",
    "state": "FL",
-   "checkin": "2027-01-01",
+   "checkin": "2027-01-02",
    "checkout": "2027-01-03",
    "shoot": "2027 USA Archery Florida State Indoor Championship"
   },
@@ -1309,8 +1309,8 @@
    "key": "tipp city, oh",
    "city": "Tipp CIty",
    "state": "OH",
-   "checkin": "2027-01-01",
-   "checkout": "2027-01-02",
+   "checkin": "2027-01-02",
+   "checkout": "2027-01-03",
    "shoot": "2027 USA Archery Ohio State Indoor and JOAD Championship"
   },
   {
